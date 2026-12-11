@@ -1,8 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.8.0 - 2026-12-11
 
-- Set up the project repository with the English translation sources, glossary, tooling, and a verified local text-build guide.
+- Packaged the first public English release from local build `0.1.53`, with full disc patches for RPCS3 and PS3 fSELF loader testing.
+- Included the English menus, campaign dialogue, field radio, timed movie subtitles, and 2× G24 font textures.
+- Published the repository's English translation sources, glossary, tooling, and verified local text-build guide.
+- Registered the exact `BLJS-10050` `01.00` decrypted ISO with Retro Trans Automatic. Physical PS3 testing remains open.
 
 ## 0.1.53 - 2026-12-11
 

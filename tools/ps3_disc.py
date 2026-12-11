@@ -34,6 +34,12 @@ def decode_record(record, path):
 
 
 def directory_entries(image, directory, encoding="ascii"):
+    for entry, _ in directory_records(image, directory, encoding):
+        yield entry
+
+
+def directory_records(image, directory, encoding="ascii"):
+    """Yield each named entry and its record's absolute byte offset."""
     data = read_extent(image, directory.sector, directory.size)
     offset = 0
     while offset < len(data):
@@ -41,6 +47,7 @@ def directory_entries(image, directory, encoding="ascii"):
         if length == 0:
             offset = (offset // SECTOR_SIZE + 1) * SECTOR_SIZE
             continue
+        record_offset = offset
         record = data[offset:offset + length]
         offset += length
         if len(record) < 34 or 33 + record[32] > len(record):
@@ -50,7 +57,7 @@ def directory_entries(image, directory, encoding="ascii"):
             continue
         name = identifier.decode(encoding).split(";", 1)[0]
         path = f"{directory.path}/{name}" if directory.path else name
-        yield decode_record(record, path)
+        yield decode_record(record, path), directory.sector * SECTOR_SIZE + record_offset
 
 
 def walk(image, directory, encoding="ascii"):

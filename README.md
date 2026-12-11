@@ -4,15 +4,19 @@ An English fan translation and localization toolchain for the original Japanese 
 
 ## Contribute
 
-Help check dialogue against the Japanese, play through both campaigns, or report text that overlaps or runs offscreen. Include your build number, campaign, mission or menu, and output mode when reporting an issue. [GitHub Issues](https://github.com/retro-trans/Gundam-Battlefield-Record/issues)
+Help check dialogue against the Japanese, play through both campaigns, or report text that overlaps or runs offscreen. Include your build number, campaign, mission or menu, and output mode when reporting an issue. [Retro Translation Discord](https://discord.gg/nZBZfTDfCP) · [GitHub Issues](https://github.com/retro-trans/Gundam-Battlefield-Record/issues)
 
 ## Play it
 
-Build `0.1.53` is the latest local test build. It includes English campaign text, menus, field radio, and timed movie subtitles. It also doubles the texture resolution of the game's G24 font. A downloadable patch has yet to be published.
+The `v0.8.0` English release packages local build `0.1.53`. It includes English campaign text, menus, field radio, and timed movie subtitles, plus the game's G24 font at twice its original texture resolution. [Release and downloads](https://github.com/retro-trans/Gundam-Battlefield-Record/releases/tag/v0.8.0)
 
 ### Apply
 
-Use a dump from your own original Japanese `BLJS-10050` disc. The development image has SHA-1 `b42e5ea09ab2e98d602a47e6303a260d8c48847a`. That checksum identifies the development input. Compatibility with other disc IDs or builds has yet to be verified. The [local text-build guide](TRANSLATING.md) shows how to test script changes with a matching extracted disc.
+Use a decrypted ISO from your own original Japanese `BLJS-10050` disc at application version `01.00`. The required ISO has SHA-1 `b42e5ea09ab2e98d602a47e6303a260d8c48847a`. In Retro Trans Tools, open **Automatic**, scan the ISO, and select the edition for your setup and version `v0.8.0`. For manual xdelta instructions, asset names, and checksums, see the [release notes](https://github.com/retro-trans/Gundam-Battlefield-Record/releases/tag/v0.8.0).
+
+Use the RPCS3 edition for emulation. The PS3 fSELF edition is provided for compatible loader testing and awaits physical hardware verification. On PS3, remove any existing installation for this title from **Game Data Utility** before starting the patched game. Keep your saves in **Saved Data Utility (PS3)**.
+
+The [local text-build guide](TRANSLATING.md) shows how to test script changes with a matching extracted disc.
 
 ## Check the translation
 
@@ -31,7 +35,7 @@ Start with [TRANSLATING.md](TRANSLATING.md) for the extract, edit, build, and ve
 | [tools](tools) | Disc and archive inspection, text reinsertion, font and subtitle tooling, and emulator diagnostics |
 | [docs/translation.md](docs/translation.md) | Asset formats, translation decisions, and build verification |
 | [docs/debug_tools.md](docs/debug_tools.md) | RPCS3 diagnostics, captures, and runtime research |
-| [CHANGELOG.md](CHANGELOG.md) | Local build history and test results |
+| [CHANGELOG.md](CHANGELOG.md) | Release history, local builds, and test results |
 
 ## Using these tools
 
