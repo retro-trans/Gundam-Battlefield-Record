@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_51_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0167_0125",
+      "start_ms": 3350,
+      "end_ms": 4500,
+      "en": "We were so close..."
+    },
+    {
+      "source": "$cpt_0167_0126",
+      "start_ms": 20900,
+      "end_ms": 22820,
+      "en": "Even if you're a fake..."
+    },
+    {
+      "source": "$cpt_0167_0126",
+      "start_ms": 22820,
+      "end_ms": 27850,
+      "en": "At least grant me one wish!"
+    }
+  ]
+}

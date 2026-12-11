@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_25.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0157_0168",
+      "start_ms": 280,
+      "end_ms": 2160,
+      "en": "What are\nVaruna's Tears?!",
+      "position": [
+        1080,
+        653
+      ]
+    },
+    {
+      "source": "$cpt_0157_0169",
+      "start_ms": 2160,
+      "end_ms": 4010,
+      "en": "You can't stop it.",
+      "position": [
+        183,
+        400
+      ]
+    },
+    {
+      "source": "$cpt_0157_0170",
+      "start_ms": 4010,
+      "end_ms": 5020,
+      "en": "What did you say?!",
+      "position": [
+        1091,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0157_0171",
+      "start_ms": 5020,
+      "end_ms": 6450,
+      "en": "You'll find out\nsoon enough.",
+      "position": [
+        183,
+        400
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

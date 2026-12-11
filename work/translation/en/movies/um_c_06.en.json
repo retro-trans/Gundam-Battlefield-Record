@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_06.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0146",
+      "start_ms": 70,
+      "end_ms": 2150,
+      "en": "Let them go and they'll just come back!"
+    },
+    {
+      "source": "$cpt_0100_0147",
+      "start_ms": 2150,
+      "end_ms": 3990,
+      "en": "That's enough..."
+    }
+  ]
+}

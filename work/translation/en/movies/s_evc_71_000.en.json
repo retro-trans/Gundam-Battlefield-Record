@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_71_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0102_0069",
+      "start_ms": 210,
+      "end_ms": 1540,
+      "en": "What's the match?",
+      "position": [
+        1083,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0102_0070",
+      "start_ms": 1640,
+      "end_ms": 4860,
+      "en": "It's the Efreet,\na Zeon ground unit!",
+      "position": [
+        177,
+        389
+      ]
+    },
+    {
+      "source": "$cpt_0102_0071",
+      "start_ms": 4860,
+      "end_ms": 8310,
+      "en": "It's highly agile.\nStay alert!",
+      "position": [
+        176,
+        389
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

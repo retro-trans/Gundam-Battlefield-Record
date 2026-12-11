@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_74_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0109_0019",
+      "start_ms": 70,
+      "end_ms": 5720,
+      "en": "Well, look at that.\nThe brigadier general\nthinks quite a bit of us.",
+      "position": [
+        1088,
+        405
+      ]
+    },
+    {
+      "source": "$cpt_0109_0020",
+      "start_ms": 5980,
+      "end_ms": 9740,
+      "en": "Of course. That's why\nwe gathered our best\nfor this unit.",
+      "position": [
+        205,
+        410
+      ]
+    },
+    {
+      "source": "$cpt_0109_0021",
+      "start_ms": 10130,
+      "end_ms": 14100,
+      "en": "Then let's go make\na damn miracle happen!",
+      "position": [
+        1088,
+        405
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

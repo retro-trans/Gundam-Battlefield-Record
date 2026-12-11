@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_99_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 100,
+      "end_ms": 4290,
+      "en": "January 1, Universal Century 0080."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 4290,
+      "end_ms": 8890,
+      "en": "My men and I heard the broadcast announcing\nthe end of the war."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 8890,
+      "end_ms": 11290,
+      "en": "I had no words."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 11290,
+      "end_ms": 17280,
+      "en": "We, the Invisible Knights, were about to carry out\nthe operation we'd been assigned."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 17280,
+      "end_ms": 22040,
+      "en": "We were to fire a projectile directly at Earth\nfrom the lunar mass driver."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 22040,
+      "end_ms": 25410,
+      "en": "The operation was called Varuna's Tears."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 25410,
+      "end_ms": 28900,
+      "en": "We intended to keep Earth in our sights from the Moon."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 28900,
+      "end_ms": 31650,
+      "en": "That would bring the Earth Federation to the table."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 31650,
+      "end_ms": 36950,
+      "en": "We would make them recognize Spacenoid independence."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 36950,
+      "end_ms": 43990,
+      "en": "My unit, the Invisible Knights, quietly suffered defeat\nbefore carrying out our mission."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 44080,
+      "end_ms": 49570,
+      "en": "Under those circumstances, it was very hard\nto accept that the war was over."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 49570,
+      "end_ms": 52750,
+      "en": "It felt as natural as washing my face in the morning."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 52750,
+      "end_ms": 57370,
+      "en": "My men and I threw ourselves into the resistance."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 57370,
+      "end_ms": 60760,
+      "en": "I did it out of pride as a soldier of Zeon."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 60760,
+      "end_ms": 66520,
+      "en": "Above all, I owed it to her. She'd infiltrated\nthe Federation army and put herself in the most danger."
+    }
+  ]
+}

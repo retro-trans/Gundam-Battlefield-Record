@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_16_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0157_0068",
+      "start_ms": 3650,
+      "end_ms": 8070,
+      "en": "I won't let any more of my people die!"
+    },
+    {
+      "source": "$cpt_0157_0069",
+      "start_ms": 9770,
+      "end_ms": 11280,
+      "en": "The Federation's got some good pilots too."
+    },
+    {
+      "source": "$cpt_0157_0070",
+      "start_ms": 11280,
+      "end_ms": 13180,
+      "en": "That voice... You're young."
+    },
+    {
+      "source": "$cpt_0157_0071",
+      "start_ms": 13180,
+      "end_ms": 14200,
+      "en": "But...!"
+    },
+    {
+      "source": "$cpt_0157_0072",
+      "start_ms": 14790,
+      "end_ms": 15650,
+      "en": "Your right!"
+    },
+    {
+      "source": "$cpt_0157_0074",
+      "start_ms": 17840,
+      "end_ms": 19620,
+      "en": "I've got you now, new suit!"
+    },
+    {
+      "source": "$cpt_0157_0075",
+      "start_ms": 19950,
+      "end_ms": 21100,
+      "en": "Cherie! Do it!"
+    },
+    {
+      "source": "$cpt_0157_0076",
+      "start_ms": 22190,
+      "end_ms": 24070,
+      "en": "Why are you leaving yourself wide open?!"
+    },
+    {
+      "source": "$cpt_0157_0077",
+      "start_ms": 24270,
+      "end_ms": 25680,
+      "en": "Fritz! Dodge!"
+    },
+    {
+      "source": "$cpt_0157_0080",
+      "start_ms": 33750,
+      "end_ms": 35700,
+      "en": "Fritz!"
+    },
+    {
+      "source": "$cpt_0157_0081",
+      "start_ms": 36450,
+      "end_ms": 37550,
+      "en": "Fritz...?"
+    },
+    {
+      "source": "$cpt_0157_0082",
+      "start_ms": 37570,
+      "end_ms": 39530,
+      "en": "You bastard! What did you do to Fritz?!"
+    },
+    {
+      "source": "$cpt_0157_0083",
+      "start_ms": 39590,
+      "end_ms": 40800,
+      "en": "Cherie! Fall back!"
+    },
+    {
+      "source": "$cpt_0157_0084",
+      "start_ms": 41130,
+      "end_ms": 44120,
+      "en": "Cherie? Did you say Cherie? It can't be..."
+    },
+    {
+      "source": "$cpt_0157_0085",
+      "start_ms": 44120,
+      "end_ms": 45150,
+      "en": "What?"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_99_001.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 560,
+      "end_ms": 7100,
+      "en": "Ailos and Fritz, my childhood friends,\nreceived their draft notices."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 7100,
+      "end_ms": 11080,
+      "en": "I was the only one who didn't receive one."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 11080,
+      "end_ms": 14350,
+      "en": "I can only assume it's because of who my father is."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 14350,
+      "end_ms": 18100,
+      "en": "Fritz was sad we wouldn't get to play together anymore."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 18100,
+      "end_ms": 25210,
+      "en": "He was more worried about me than afraid\nof joining the military. That moved me."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 25210,
+      "end_ms": 28180,
+      "en": "I was lucky to have such good friends."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 28180,
+      "end_ms": 34720,
+      "en": "I couldn't in good conscience leave the fight\nfor Side 3's independence to the two of them."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 34720,
+      "end_ms": 39300,
+      "en": "I just told my parents I'd decided to enlist."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 39300,
+      "end_ms": 43610,
+      "en": "Father was pleased. Mother cried."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 43610,
+      "end_ms": 47580,
+      "en": "What will Fritz and Ailos say?"
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 47580,
+      "end_ms": 54030,
+      "en": "Fritz will probably laugh and tell me\nI'm wasting a perfectly good exemption."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 54030,
+      "end_ms": 58400,
+      "en": "She's been in the military for three years."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 58400,
+      "end_ms": 62950,
+      "en": "Tatiana will probably look worried."
+    }
+  ]
+}

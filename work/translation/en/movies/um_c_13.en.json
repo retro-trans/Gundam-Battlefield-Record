@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_13.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0102_0124",
+      "start_ms": 0,
+      "end_ms": 1480,
+      "en": "You're one to talk.",
+      "position": [
+        198,
+        656
+      ]
+    },
+    {
+      "source": "$cpt_0102_0125",
+      "start_ms": 1480,
+      "end_ms": 5750,
+      "en": "You were in more\ndanger than anyone\nin that fight.",
+      "position": [
+        198,
+        656
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

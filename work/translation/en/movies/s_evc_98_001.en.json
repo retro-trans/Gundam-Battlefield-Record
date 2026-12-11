@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_001.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 2960,
+      "end_ms": 7560,
+      "en": "January 3, Universal Century 0079."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 7560,
+      "end_ms": 11550,
+      "en": "Side 3, the space colony farthest from Earth..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 11550,
+      "end_ms": 16350,
+      "en": "...declared itself the Principality of Zeon."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 16350,
+      "end_ms": 20700,
+      "en": "It began a war of independence\nagainst the Earth Federation government."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 62700,
+      "end_ms": 65900,
+      "en": "Just one month after the war began..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 65900,
+      "end_ms": 72580,
+      "en": "...the fighting between Zeon and the Federation\nhad killed half the total population."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 74200,
+      "end_ms": 77140,
+      "en": "Even then, the war went on."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 77140,
+      "end_ms": 83750,
+      "en": "The fighting lasted an entire year."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 83800,
+      "end_ms": 92100,
+      "en": "January 1, Universal Century 0080."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 92100,
+      "end_ms": 96000,
+      "en": "In Granada, a city on the Moon..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 96000,
+      "end_ms": 101250,
+      "en": "...the Earth Federation and the provisional government\nof the Republic of Zeon signed an armistice."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 101250,
+      "end_ms": 106850,
+      "en": "The conflict would be known as the One Year War."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 106850,
+      "end_ms": 110850,
+      "en": "It ended in an Earth Federation victory."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 110850,
+      "end_ms": 118370,
+      "en": "But the fires of war still smoldered\nin corners of the world."
+    }
+  ]
+}

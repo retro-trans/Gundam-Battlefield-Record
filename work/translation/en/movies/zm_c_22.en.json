@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_22.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0158_0052",
+      "start_ms": 180,
+      "end_ms": 2390,
+      "en": "Next, we'll make\nVaruna's Tears fall.",
+      "position": [
+        216,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0158_0053",
+      "start_ms": 2820,
+      "end_ms": 3930,
+      "en": "Wait for me, Fritz.",
+      "position": [
+        216,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0158_0054",
+      "start_ms": 3930,
+      "end_ms": 5630,
+      "en": "We're almost there,\nTatiana...",
+      "position": [
+        216,
+        650
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0117.xmb": {
+      "4": "They've taken up positions for the launch.",
+      "8": "From the Earth-Moon alignment, they're likely aiming\nat Augusta Base again, as in their failed attempt.",
+      "12": "If the projectile strikes Augusta Base directly,\nthe damage will be catastrophic.",
+      "16": "There's very little time before they launch it.",
+      "20": "Recon reports that the enemy has already\nloaded a projectile into the mass driver.",
+      "24": "Phantom Sweep Corps, sortie immediately.\nStop the enemy operation.",
+      "28": "Settle what followed you here from Earth.",
+      "96": "I'll beat you here and settle this once and for all.",
+      "108": "There's no way the Invisible Knights will lose.",
+      "112": "I'll put an end to all of it.",
+      "116": "Drop dead, you hyenas!",
+      "120": "If they come at us, we shoot or we're dead.",
+      "124": "Damn it. This fight makes me sick.",
+      "128": "We don't have time to dwell on that now.",
+      "132": "That lead suit... The Federation's white one?!",
+      "136": "Stay out of my way, white suit!",
+      "140": "I'll win this here, whatever it takes!",
+      "148": "We can't afford to lose here.\nWe came to space to win.",
+      "152": "We owe it to the people who got us into space!",
+      "156": "We've got to go on the attack.",
+      "160": "Whoever they are, we'll lose if we lose our nerve.",
+      "164": "It's simple enough.\nWhoever wins here decides everything.",
+      "168": "Get out of here! Just disappear!",
+      "208": "Ever since we met at Odessa,\nit seems we were fated to end up here!",
+      "276": "Roger.",
+      "280": "Yes, sir!",
+      "284": "All right, get going!",
+      "288": "Phantom Sweep Corps, launching!",
+      "292": "Understood.",
+      "296": "We only succeed if every suit makes it back. Understood?",
+      "300": "Phantom Sweep Corps, sortie!",
+      "304": "All of you... Thank you for your courage.",
+      "308": "The mass driver belongs to all humanity.\nI agree with the captain.",
+      "312": "We'll do it our way, right to the end.",
+      "316": "Doing the impossible is what we're best at, isn't it?",
+      "320": "I'm sorry to put you all on such a dangerous mission.",
+      "324": "Send the suits in. Wipe out the enemy and end the threat.",
+      "328": "Blowing up the mass driver with the mega particle cannon\nshould be our last resort.",
+      "428": "This won't take long, but remember the name.\nErik Blanke!",
+      "432": "Now, let's begin!",
+      "452": "That's all I needed to hear.",
+      "456": "I know the grief of losing people.",
+      "460": "The winners can't know how it hurts to lose.",
+      "464": "You think that alone can set people free?!",
+      "468": "The war's over.",
+      "472": "Don't cause any more grief!",
+      "476": "I don't see it that way.",
+      "480": "This fight is pointless!",
+      "484": "Hugues Courand.",
+      "488": "What's your name?"
+    },
+    "game/language/lang_file_jp04_0119.xmb": {
+      "4": "Attack as soon as you spot the enemy.",
+      "8": "Radar has picked up an enemy contact.",
+      "12": "We believe enemy units are hiding in this area.",
+      "16": "All enemy units confirmed eliminated. Mission complete.",
+      "20": "Enemy force spotted! Wipe them out!"
+    },
+    "game/language/lang_file_jp04_0123.xmb": {
+      "4": "Enemy force spotted! Wipe them out!",
+      "8": "All enemy units confirmed eliminated. Mission complete.",
+      "12": "Attack as soon as you spot the enemy.",
+      "16": "Radar has picked up an enemy contact.",
+      "20": "We believe enemy units are hiding in this area."
+    },
+    "game/language/lang_file_jp04_0125.xmb": {
+      "12": "Attack as soon as you spot the enemy.",
+      "16": "Radar has picked up an enemy contact.",
+      "20": "We believe enemy units are hiding in this area."
+    },
+    "game/language/lang_file_jp04_0127.xmb": {
+      "12": "Attack as soon as you spot the enemy.",
+      "16": "Radar has picked up an enemy contact.",
+      "20": "We believe enemy units are hiding in this area."
+    },
+    "game/language/lang_file_jp04_0132.xmb": {
+      "12": "Attack as soon as you spot the enemy.",
+      "16": "Radar has picked up an enemy contact.",
+      "20": "We believe enemy units are hiding in this area."
+    },
+    "game/language/lang_file_jp04_0120.xmb": {
+      "4": "This is our chance to thin out their forces.",
+      "8": "Attack the enemy force and wipe them out.",
+      "12": "Recon spotted an enemy force on the move.",
+      "16": "All enemy units confirmed eliminated. Mission complete.",
+      "20": "Enemy force spotted! Begin hit-and-run attacks now!"
+    },
+    "game/language/lang_file_jp04_0121.xmb": {
+      "4": "Enemy force spotted! Begin hit-and-run attacks now!",
+      "8": "All enemy units confirmed eliminated. Mission complete.",
+      "12": "This is our chance to thin out their forces.",
+      "16": "Attack the enemy force and wipe them out.",
+      "20": "Recon spotted an enemy force on the move."
+    },
+    "game/language/lang_file_jp04_0128.xmb": {
+      "12": "This is our chance to thin out their forces.",
+      "16": "Attack the enemy force and wipe them out.",
+      "20": "Recon spotted an enemy force on the move."
+    },
+    "game/language/lang_file_jp04_0129.xmb": {
+      "12": "This is our chance to thin out their forces.",
+      "16": "Attack the enemy force and wipe them out.",
+      "20": "Recon spotted an enemy force on the move."
+    },
+    "game/language/lang_file_jp04_0131.xmb": {
+      "12": "This is our chance to thin out their forces.",
+      "16": "Attack the enemy force and wipe them out.",
+      "20": "Recon spotted an enemy force on the move."
+    },
+    "game/language/lang_file_jp04_0122.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Intercept the enemy force inside the base!",
+      "12": "Enemy units have entered the base.",
+      "16": "They're probably probing our defenses in force.",
+      "20": "Intercept them at once."
+    },
+    "game/language/lang_file_jp04_0124.xmb": {
+      "4": "Enemy units have entered the base.",
+      "8": "They're probably probing our defenses in force.",
+      "12": "Intercept them at once.",
+      "16": "All enemy units confirmed eliminated. Mission complete.",
+      "20": "Intercept the enemy force inside the base!"
+    },
+    "game/language/lang_file_jp04_0126.xmb": {
+      "12": "Enemy units have entered the base.",
+      "16": "They're probably probing our defenses in force.",
+      "20": "Intercept them at once."
+    },
+    "game/language/lang_file_jp04_0130.xmb": {
+      "12": "Enemy units have entered the base.",
+      "16": "They're probably probing our defenses in force.",
+      "20": "Intercept them at once."
+    },
+    "game/language/lang_file_jp04_0134.xmb": {
+      "12": "Enemy units have entered the base.",
+      "16": "They're probably probing our defenses in force.",
+      "20": "Intercept them at once."
+    }
+  }
+}

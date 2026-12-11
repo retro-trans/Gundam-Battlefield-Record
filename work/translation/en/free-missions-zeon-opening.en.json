@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0125.xmb": {
+      "4": "Enemy force spotted! Wipe them out!",
+      "8": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0126.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Intercept the enemy force inside the base!"
+    },
+    "game/language/lang_file_jp04_0127.xmb": {
+      "4": "Enemy force spotted! Wipe them out!",
+      "8": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0128.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Begin hit-and-run attacks now!"
+    },
+    "game/language/lang_file_jp04_0129.xmb": {
+      "4": "Enemy force spotted! Begin hit-and-run attacks now!",
+      "8": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0130.xmb": {
+      "4": "Intercept the enemy force inside the base!",
+      "8": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0131.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Begin hit-and-run attacks now!"
+    },
+    "game/language/lang_file_jp04_0132.xmb": {
+      "4": "Enemy force spotted! Wipe them out!",
+      "8": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0133.xmb": {
+      "4": "We'll attack the enemy base to keep them tied down.",
+      "8": "Good luck with the operation.",
+      "12": "Get inside the base and attack its defenders.",
+      "16": "Looks like we've hit their defenses hard enough.\nDon't chase them. Pull out at once.",
+      "20": "Begin your attack on their defenses!"
+    },
+    "game/language/lang_file_jp04_0134.xmb": {
+      "4": "Intercept the enemy force inside the base!",
+      "8": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0150.xmb": {
+      "4": "We can't let the Zeon remnants get the better of us.",
+      "8": "We're letting Zeon remnants run rings around us.\nWe'll be a laughingstock!",
+      "12": "Those damn Zeon remnants. How dare they pull this!",
+      "16": "Panic and you'll play right into Zeon's hands.",
+      "20": "We can't let the Zeon remnants get the better of us.",
+      "24": "Can we really keep fighting like this?",
+      "28": "We're short-handed! Wake the others up!",
+      "32": "Destroy it before you let it fall into enemy hands!",
+      "36": "Even a civilian could steal a mobile suit here.",
+      "40": "Commander, I'll cover you now.",
+      "56": "They let us get this close so easily...\nThe Federation's security is a complete mess.",
+      "60": "That makes our job easier.\nWhat's the problem?",
+      "64": "Besides, it proves the diversion in Africa worked.",
+      "68": "I don't know how you can be so laid-back.",
+      "72": "Why, I'm honored.",
+      "76": "We're short on mobile suits and supplies too.",
+      "80": "So being short-handed is our biggest weakness.",
+      "84": "Before we pull out,\nwe should clear out the enemy force, Commander.",
+      "88": "We've collected enough supplies.\nLet's get out before we take any losses.",
+      "92": "Commander, give us our orders.",
+      "96": "Nothing like a cockpit to settle my nerves.",
+      "100": "I-I'm sorry.",
+      "104": "We ran the numbers here.\nSupport vehicle, check if our escape route has changed!",
+      "108": "J-just a moment, please.",
+      "112": "Support vehicle, what's left of the enemy force?",
+      "268": "Damn it, where's the enemy? Where are our people?",
+      "292": "Ah, so the only thing we're not short of\nis your chatter.",
+      "296": "Could say the same about Ailos's sarcasm.",
+      "300": "Enemy forces are marked on your radar.",
+      "304": "Take out the enemy suits and secure our way out."
+    }
+  }
+}

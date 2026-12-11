@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_002.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 0,
+      "end_ms": 3850,
+      "en": "The fires of war still stain the world red."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 4910,
+      "end_ms": 11200,
+      "en": "Zeon remnants who landed on Earth\ncontinue to wage guerrilla war around the globe."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 12000,
+      "end_ms": 17970,
+      "en": "The Federation military downsized so rapidly after the war\nthat some regions were left short of troops."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 17970,
+      "end_ms": 21580,
+      "en": "It fell a step behind the Zeon remnants."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 22190,
+      "end_ms": 29400,
+      "en": "To regain the initiative, the Federation formed a special\noperations unit to hunt down the guerrillas."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 29850,
+      "end_ms": 32940,
+      "en": "They called it the Phantom Sweep Corps."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 34200,
+      "end_ms": 38350,
+      "en": "A year and a half has passed\nsince the day we were promised peace."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 39340,
+      "end_ms": 45420,
+      "en": "People were supposed to hear bells ringing for them.\nAll they hear now is the dry crack of gunfire."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 46530,
+      "end_ms": 49740,
+      "en": "What did the end of the war even mean?"
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 50500,
+      "end_ms": 54610,
+      "en": "The One Year War still hangs over the world\nlike a ghost."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 55280,
+      "end_ms": 59330,
+      "en": "Or maybe I'm the ghost."
+    }
+  ]
+}

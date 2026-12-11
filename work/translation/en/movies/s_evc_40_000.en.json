@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_40_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0157_0063",
+      "start_ms": 5050,
+      "end_ms": 6350,
+      "en": "That insignia?!"
+    },
+    {
+      "source": "$cpt_0157_0064",
+      "start_ms": 6350,
+      "end_ms": 8050,
+      "en": "What's the Odessa unit doing here?!"
+    },
+    {
+      "source": "$cpt_0157_0065",
+      "start_ms": 8050,
+      "end_ms": 10040,
+      "en": "Take it down! Follow me!"
+    },
+    {
+      "source": "$cpt_0157_0067",
+      "start_ms": 14150,
+      "end_ms": 15150,
+      "en": "The enemy?!"
+    },
+    {
+      "source": "$cpt_0157_0068",
+      "start_ms": 15150,
+      "end_ms": 17100,
+      "en": "I won't let any more of my people die!"
+    },
+    {
+      "source": "$cpt_0157_0069",
+      "start_ms": 17100,
+      "end_ms": 19020,
+      "en": "The Federation's got some good pilots too."
+    },
+    {
+      "source": "$cpt_0157_0070",
+      "start_ms": 19020,
+      "end_ms": 21270,
+      "en": "That voice... You're young."
+    },
+    {
+      "source": "$cpt_0157_0071",
+      "start_ms": 21270,
+      "end_ms": 22400,
+      "en": "But...!"
+    },
+    {
+      "source": "$cpt_0157_0072",
+      "start_ms": 22400,
+      "end_ms": 23640,
+      "en": "On the right!"
+    },
+    {
+      "source": "$cpt_0157_0074",
+      "start_ms": 24100,
+      "end_ms": 25740,
+      "en": "I've got you now, new suit!"
+    },
+    {
+      "source": "$cpt_0157_0075",
+      "start_ms": 25900,
+      "end_ms": 27190,
+      "en": "Cherie! Do it!"
+    },
+    {
+      "source": "$cpt_0157_0076",
+      "start_ms": 27260,
+      "end_ms": 30040,
+      "en": "Why are you leaving yourself wide open?!"
+    },
+    {
+      "source": "$cpt_0157_0077",
+      "start_ms": 30100,
+      "end_ms": 31900,
+      "en": "Fritz! Dodge!"
+    },
+    {
+      "source": "$cpt_0157_0080",
+      "start_ms": 40850,
+      "end_ms": 42140,
+      "en": "Fritz!"
+    },
+    {
+      "source": "$cpt_0157_0081",
+      "start_ms": 42140,
+      "end_ms": 43280,
+      "en": "Fritz...?"
+    },
+    {
+      "source": "$cpt_0157_0082",
+      "start_ms": 43300,
+      "end_ms": 45320,
+      "en": "You bastard! What did you do to Fritz?!"
+    },
+    {
+      "source": "$cpt_0157_0083",
+      "start_ms": 45440,
+      "end_ms": 47070,
+      "en": "Cherie! Fall back!"
+    },
+    {
+      "source": "$cpt_0157_0084",
+      "start_ms": 47100,
+      "end_ms": 49660,
+      "en": "Cherie? Did you say Cherie? It can't be..."
+    },
+    {
+      "source": "$cpt_0157_0085",
+      "start_ms": 49780,
+      "end_ms": 51050,
+      "en": "What?"
+    }
+  ]
+}

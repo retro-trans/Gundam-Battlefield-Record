@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_03.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0080",
+      "start_ms": 45,
+      "end_ms": 4830,
+      "en": "Hugues Courand...\nThey say you get your\nmen killed. Is it true?",
+      "position": [
+        1093,
+        649
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

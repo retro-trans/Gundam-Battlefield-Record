@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_02.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0077",
+      "start_ms": 20,
+      "end_ms": 1870,
+      "en": "I just got here and\nyou want me to die?!",
+      "position": [
+        1060,
+        660
+      ]
+    },
+    {
+      "source": "$cpt_0100_0078",
+      "start_ms": 1870,
+      "end_ms": 6170,
+      "en": "With Captain Courand's\nluck, we might make\nit back alive.",
+      "position": [
+        197,
+        651
+      ]
+    },
+    {
+      "source": "$cpt_0100_0079",
+      "start_ms": 6170,
+      "end_ms": 9570,
+      "en": "I hear that luck of yours\ngets your people killed.",
+      "position": [
+        1060,
+        660
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

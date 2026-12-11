@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_25_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0113_0121",
+      "start_ms": 30500,
+      "end_ms": 32000,
+      "en": "Wow..."
+    },
+    {
+      "source": "$cpt_0113_0123",
+      "start_ms": 36500,
+      "end_ms": 38450,
+      "en": "Brigadier General, what is this?"
+    },
+    {
+      "source": "$cpt_0113_0124",
+      "start_ms": 40100,
+      "end_ms": 43620,
+      "en": "Take your squad to the Moon\nand strike the Zeon remnants."
+    },
+    {
+      "source": "$cpt_0113_0125",
+      "start_ms": 43620,
+      "end_ms": 47340,
+      "en": "I've already cleared it."
+    },
+    {
+      "source": "$cpt_0113_0126",
+      "start_ms": 47340,
+      "end_ms": 48560,
+      "en": "And you, sir?"
+    },
+    {
+      "source": "$cpt_0113_0127",
+      "start_ms": 48560,
+      "end_ms": 53300,
+      "en": "Captain Hugues Courand.\nCarry out your orders."
+    }
+  ]
+}

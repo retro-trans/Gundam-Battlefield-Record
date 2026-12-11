@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_008.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 110,
+      "end_ms": 1560,
+      "en": "Command to all units."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 1560,
+      "end_ms": 6600,
+      "en": "Operation Desert Wind begins at 2100 hours."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 6600,
+      "end_ms": 11840,
+      "en": "We'll finish off the Zeon remnants hiding in Africa."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 11840,
+      "end_ms": 13660,
+      "en": "I've reached my assigned position."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 13660,
+      "end_ms": 15480,
+      "en": "Ready?"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 15480,
+      "end_ms": 15890,
+      "en": "Yes, sir."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 15890,
+      "end_ms": 19020,
+      "en": "They say the war ended a year ago."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 22100,
+      "end_ms": 24380,
+      "en": "Invisible Knights, move out."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 24380,
+      "end_ms": 25540,
+      "en": "- Roger.\n- Roger."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 25540,
+      "end_ms": 28820,
+      "en": "Two, Three, we're returning fire."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 28820,
+      "end_ms": 30220,
+      "en": "- Got it.\n- Understood."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 30220,
+      "end_ms": 36460,
+      "en": "We believe the enemy knew about our operation in advance."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 36460,
+      "end_ms": 38980,
+      "en": "Is this really the time to analyze it?!"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 38980,
+      "end_ms": 40360,
+      "en": "Change formation."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 40360,
+      "end_ms": 42040,
+      "en": "V Formation."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 44420,
+      "end_ms": 46990,
+      "en": "I'll take the spiked suit!"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 47020,
+      "end_ms": 49680,
+      "en": "They actually forced me back?!"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 49680,
+      "end_ms": 52540,
+      "en": "We're stronger together than they are."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 52540,
+      "end_ms": 54100,
+      "en": "Order all units to open fire."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 54480,
+      "end_ms": 57060,
+      "en": "Varuna's Tears..."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 57060,
+      "end_ms": 58940,
+      "en": "By our own hands..."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 58940,
+      "end_ms": 60940,
+      "en": "The stars will rain down here..."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 60940,
+      "end_ms": 62140,
+      "en": "What are you doing?"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 62140,
+      "end_ms": 63900,
+      "en": "The time has come."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 63900,
+      "end_ms": 67080,
+      "en": "Captain Courand, intercept them!"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 73420,
+      "end_ms": 75510,
+      "en": "This could change history."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 75510,
+      "end_ms": 77480,
+      "en": "Then let's make a miracle happen!"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 77480,
+      "end_ms": 79280,
+      "en": "What's your name?"
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 79280,
+      "end_ms": 81300,
+      "en": "Hugues Courand."
+    },
+    {
+      "source": "Original title trailer soundtrack",
+      "start_ms": 81300,
+      "end_ms": 84460,
+      "en": "Remember the name Erik Blanke!"
+    }
+  ]
+}

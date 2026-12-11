@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_08.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0151",
+      "start_ms": 70,
+      "end_ms": 5200,
+      "en": "The captain remembers\nthere's a person\nin every cockpit...",
+      "position": [
+        216,
+        646
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

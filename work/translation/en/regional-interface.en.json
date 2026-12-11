@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_kr00.xmb": {
+      "1508": "There isn't enough space on the hard disk."
+    },
+    "game/language/lang_file_us00.xmb": {
+      "1508": "There isn't enough space on the hard disk."
+    },
+    "game/language/lang_file_kr03.xmb": {
+      "1472": "Opening movie",
+      "1744": "Opening movie"
+    },
+    "game/language/lang_file_us03.xmb": {
+      "1472": "Opening movie",
+      "1744": "Opening movie"
+    }
+  }
+}

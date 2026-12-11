@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_32_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0152_0044",
+      "start_ms": 110,
+      "end_ms": 3290,
+      "en": "Zeon's here! Abort the Efreet's startup test!"
+    },
+    {
+      "source": "$cpt_0152_0045",
+      "start_ms": 3290,
+      "end_ms": 5980,
+      "en": "Damn it! Where are our mobile suits?!"
+    },
+    {
+      "source": "$cpt_0152_0046",
+      "start_ms": 9420,
+      "end_ms": 10850,
+      "en": "The Efreet..."
+    },
+    {
+      "source": "$cpt_0152_0047",
+      "start_ms": 14040,
+      "end_ms": 15170,
+      "en": "Is that it?"
+    },
+    {
+      "source": "$cpt_0152_0049",
+      "start_ms": 17900,
+      "end_ms": 19420,
+      "en": "You think that'll stop me?!"
+    },
+    {
+      "source": "$cpt_0152_0051",
+      "start_ms": 25540,
+      "end_ms": 27920,
+      "en": "Their courage got them killed."
+    },
+    {
+      "source": "$cpt_0152_0052",
+      "start_ms": 29960,
+      "end_ms": 31680,
+      "en": "Hilde, take care of this one!"
+    },
+    {
+      "source": "$cpt_0152_0053",
+      "start_ms": 31680,
+      "end_ms": 32940,
+      "en": "Roger!"
+    },
+    {
+      "source": "$cpt_0152_0054",
+      "start_ms": 39980,
+      "end_ms": 42600,
+      "en": "I've come for you, Efreet."
+    },
+    {
+      "source": "$cpt_0152_0055",
+      "start_ms": 44160,
+      "end_ms": 46340,
+      "en": "I'll have to thank the mechanics."
+    },
+    {
+      "source": "$cpt_0152_0057",
+      "start_ms": 46340,
+      "end_ms": 48500,
+      "en": "I'd have done it already if it were that easy!"
+    },
+    {
+      "source": "$cpt_0152_0063",
+      "start_ms": 50340,
+      "end_ms": 54020,
+      "en": "I know that response. This is a Zeon mobile suit."
+    },
+    {
+      "source": "$cpt_0152_0064",
+      "start_ms": 54020,
+      "end_ms": 56440,
+      "en": "Now this is getting interesting!"
+    },
+    {
+      "source": "$cpt_0152_0066",
+      "start_ms": 68120,
+      "end_ms": 71660,
+      "en": "Erik Blanke here. We've seized the Efreet!"
+    },
+    {
+      "source": "$cpt_0152_0067",
+      "start_ms": 71660,
+      "end_ms": 74250,
+      "en": "We're pulling out as planned!"
+    }
+  ],
+  "timing_review_open": [
+    "One apparent name call near 60 seconds needs a channel-by-channel audio check."
+  ]
+}

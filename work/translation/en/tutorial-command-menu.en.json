@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp02.xmb": {
+      "236": "Attack",
+      "308": "Charge",
+      "388": "Resupply",
+      "720": "Ally Fire",
+      "748": "Volley",
+      "3180": "Ally Hold",
+      "3700": "A Form.",
+      "3716": "V Form."
+    }
+  }
+}

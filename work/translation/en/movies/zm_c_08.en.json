@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_08.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0153_0081",
+      "start_ms": 70,
+      "end_ms": 2770,
+      "en": "Tatiana... Why did\nyou come out here?",
+      "position": [
+        1055,
+        653
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

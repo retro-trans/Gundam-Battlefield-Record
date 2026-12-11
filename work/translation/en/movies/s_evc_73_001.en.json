@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_73_001.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 40,
+      "end_ms": 2860,
+      "source": "$cpt_0157_0087",
+      "en": "Estelle! Tell Christo\nto send Hilde out!",
+      "position": [
+        1093,
+        405
+      ]
+    },
+    {
+      "start_ms": 2860,
+      "end_ms": 4330,
+      "source": "$cpt_0157_0088",
+      "en": "I'm already nearby.",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 4330,
+      "end_ms": 6860,
+      "source": "$cpt_0157_0089",
+      "en": "The unit from Odessa?\nAre they good?",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 7360,
+      "end_ms": 9520,
+      "source": "$cpt_0157_0090",
+      "en": "They're nothing like\nthe enemies we've fought.",
+      "position": [
+        1093,
+        405
+      ]
+    },
+    {
+      "start_ms": 9520,
+      "end_ms": 12720,
+      "source": "$cpt_0157_0091",
+      "en": "If you say that,\nthey must be the real thing.",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 12720,
+      "end_ms": 14840,
+      "source": "$cpt_0157_0092",
+      "en": "And Tatiana too...",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 14840,
+      "end_ms": 16580,
+      "source": "$cpt_0157_0093",
+      "en": "There's no doubt\nabout that either.",
+      "position": [
+        1093,
+        405
+      ]
+    },
+    {
+      "start_ms": 16580,
+      "end_ms": 18520,
+      "source": "$cpt_0157_0094",
+      "en": "Commander!\nGive us orders!",
+      "position": [
+        214,
+        426
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

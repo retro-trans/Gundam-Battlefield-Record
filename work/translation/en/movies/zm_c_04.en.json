@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_04.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 140,
+      "end_ms": 3980,
+      "source": "$cpt_0150_0063",
+      "en": "Ailos, Fritz, go ahead.\nI'll bring up the rear."
+    },
+    {
+      "start_ms": 4240,
+      "end_ms": 5640,
+      "source": "$cpt_0150_0064",
+      "en": "Roger. Moving ahead."
+    },
+    {
+      "start_ms": 6000,
+      "end_ms": 8080,
+      "source": "$cpt_0150_0065",
+      "en": "They won't catch up anytime soon."
+    },
+    {
+      "start_ms": 8780,
+      "end_ms": 11120,
+      "source": "$cpt_0150_0066",
+      "en": "Commander, you take things\na little too seriously."
+    },
+    {
+      "start_ms": 11260,
+      "end_ms": 13140,
+      "source": "$cpt_0150_0067",
+      "en": "You could stand to be more serious."
+    },
+    {
+      "start_ms": 13300,
+      "end_ms": 14520,
+      "source": "$cpt_0150_0068",
+      "en": "Well, thank you."
+    }
+  ]
+}

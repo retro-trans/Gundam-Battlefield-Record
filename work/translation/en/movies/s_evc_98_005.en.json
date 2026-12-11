@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_005.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0113_0000",
+      "start_ms": 280,
+      "end_ms": 3660,
+      "en": "I want this to end without anyone else dying."
+    },
+    {
+      "source": "$cpt_0113_0001",
+      "start_ms": 3660,
+      "end_ms": 6760,
+      "en": "Is that what you want, Captain?"
+    },
+    {
+      "source": "$cpt_0113_0002",
+      "start_ms": 6760,
+      "end_ms": 9750,
+      "en": "What are your comrades trying to do?"
+    },
+    {
+      "source": "$cpt_0113_0003",
+      "start_ms": 9750,
+      "end_ms": 15510,
+      "en": "Some of them are trying to get into space.\nOthers are trying to stop them."
+    },
+    {
+      "source": "$cpt_0113_0004",
+      "start_ms": 15510,
+      "end_ms": 17970,
+      "en": "Cherie, you..."
+    },
+    {
+      "source": "$cpt_0113_0005",
+      "start_ms": 17970,
+      "end_ms": 22500,
+      "en": "You may find this hard to believe now,\nbut Cherie Allison..."
+    },
+    {
+      "source": "$cpt_0113_0006",
+      "start_ms": 22500,
+      "end_ms": 29230,
+      "en": "I was happy serving under you\nin the Phantom Sweep Corps."
+    },
+    {
+      "source": "$cpt_0113_0007",
+      "start_ms": 29230,
+      "end_ms": 31820,
+      "en": "You think too highly of me, too."
+    },
+    {
+      "source": "$cpt_0113_0008",
+      "start_ms": 31820,
+      "end_ms": 34380,
+      "en": "No. I meant every word."
+    },
+    {
+      "source": "$cpt_0113_0008",
+      "start_ms": 34380,
+      "end_ms": 37840,
+      "en": "If I could have, I'd have stayed by your side..."
+    },
+    {
+      "source": "$cpt_0113_0009",
+      "start_ms": 37930,
+      "end_ms": 42100,
+      "en": "Then why did you..."
+    },
+    {
+      "source": "$cpt_0113_0010",
+      "start_ms": 43210,
+      "end_ms": 48420,
+      "en": "I'll tell you, Captain.\nEverything about Varuna's Tears."
+    },
+    {
+      "source": "$cpt_0113_0011",
+      "start_ms": 48420,
+      "end_ms": 49430,
+      "en": "Thank you."
+    },
+    {
+      "source": "$cpt_0113_0012",
+      "start_ms": 49430,
+      "end_ms": 51600,
+      "en": "You didn't say you were sorry."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_72_001.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0156_0043",
+      "start_ms": 200,
+      "end_ms": 2480,
+      "en": "Where's the easiest place\nto break their line?!",
+      "position": [
+        1060,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0156_0044",
+      "start_ms": 2480,
+      "end_ms": 4100,
+      "en": "I'll mark it on radar!",
+      "position": [
+        212,
+        350
+      ]
+    },
+    {
+      "source": "$cpt_0156_0045",
+      "start_ms": 4100,
+      "end_ms": 7310,
+      "en": "Keep your speed up.\nWe're going straight\nthrough their line.",
+      "position": [
+        1060,
+        650
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

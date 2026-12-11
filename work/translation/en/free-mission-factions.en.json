@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp03.xmb": {
+      "368": "Pilot a mobile suit for the Federation.\nFight to drive out the Zeon remnants\nhiding across the world.\n\nChoose easy-to-handle, versatile suits\nsuch as the GM or Gundam.",
+      "1236": "Join a Zeon remnant unit.\nStrike back at the Earth Federation.\n\nChoose from a range of mobile suits.\nThe Zaku is versatile, the Gouf excels\nin melee, and the Dom is highly mobile."
+    }
+  }
+}

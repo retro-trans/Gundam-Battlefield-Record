@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp01.xmb": {
+      "1356": "Pilot Name",
+      "2432": "Player",
+      "3588": "Enter Pilot Name"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_29_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Original cinematic dialogue, front stereo channels",
+      "start_ms": 8100,
+      "end_ms": 10050,
+      "en": "I've lost..."
+    },
+    {
+      "source": "Original cinematic dialogue, front stereo channels",
+      "start_ms": 10050,
+      "end_ms": 13000,
+      "en": "What are you?"
+    },
+    {
+      "source": "Original cinematic dialogue, front stereo channels",
+      "start_ms": 13000,
+      "end_ms": 16200,
+      "en": "It's over..."
+    },
+    {
+      "source": "$cpt_0117_0112",
+      "start_ms": 119980,
+      "end_ms": 123300,
+      "en": "I don't think I'll be joining you yet..."
+    },
+    {
+      "source": "$cpt_0117_0113",
+      "start_ms": 123300,
+      "end_ms": 127050,
+      "en": "I'll come see you when I get back to Earth."
+    },
+    {
+      "source": "$cpt_0117_0113",
+      "start_ms": 127050,
+      "end_ms": 129950,
+      "en": "I hope you can forgive me for that."
+    },
+    {
+      "source": "$cpt_0117_0114",
+      "start_ms": 129950,
+      "end_ms": 133640,
+      "en": "Hugues Courand in the 7th Gundam.\nReturning to base."
+    }
+  ]
+}

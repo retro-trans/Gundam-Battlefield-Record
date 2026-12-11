@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_09_000.pam",
+  "status": "disc dialogue matched, RPCS3 autoplay diagnostic verified",
+  "segments": [
+    {"start_ms": 360, "end_ms": 1500, "source": "$cpt_0104_0054", "en": "How many more?"},
+    {"start_ms": 1500, "end_ms": 8100, "source": "$cpt_0104_0055", "en": "Four suits... Wait, five, six...\nN-no way!"},
+    {"start_ms": 8100, "end_ms": 11120, "source": "$cpt_0104_0056", "en": "You gotta be kidding me."},
+    {"start_ms": 11120, "end_ms": 15260, "source": "$cpt_0104_0057", "en": "Do they really still have the\nstrength to wage a war?"},
+    {"start_ms": 15260, "end_ms": 19060, "source": "$cpt_0104_0058", "en": "Guess it's still too early for a break."},
+    {"start_ms": 19060, "end_ms": 24580, "source": "$cpt_0104_0059", "en": "Brig. Gen. Godwin, we should\nfall back and re-form the line."},
+    {"start_ms": 24580, "end_ms": 29660, "source": "$cpt_0104_0060", "en": "I can't authorize a retreat.\nWithout the port, this city can't function."},
+    {"start_ms": 29660, "end_ms": 33160, "source": "$cpt_0104_0061", "en": "Stop the enemy right where you are,\nwhatever it takes!"},
+    {"start_ms": 33160, "end_ms": 35400, "source": "$cpt_0104_0062", "en": "But we'd be throwing lives away..."},
+    {"start_ms": 35400, "end_ms": 38560, "source": "$cpt_0104_0063", "en": "You gonna run off alone\nand get your people killed again?"},
+    {"start_ms": 38560, "end_ms": 41580, "source": "$cpt_0104_0064", "en": "Just like in Operation 41."},
+    {"start_ms": 41580, "end_ms": 46420, "source": "$cpt_0104_0066", "en": "Two and Three, we stop the enemy here."}
+  ]
+}

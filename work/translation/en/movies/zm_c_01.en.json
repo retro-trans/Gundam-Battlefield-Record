@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_01.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0150_0028",
+      "start_ms": 260,
+      "end_ms": 3360,
+      "en": "Even a civilian could\nsteal a mobile suit here.",
+      "position": [
+        1060,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0150_0029",
+      "start_ms": 3360,
+      "end_ms": 6480,
+      "en": "Commander,\nI'll cover you.",
+      "position": [
+        1060,
+        650
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

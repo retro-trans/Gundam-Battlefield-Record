@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_04.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0142",
+      "start_ms": 140,
+      "end_ms": 5550,
+      "en": "So this is battle...\nI thought I was ready.\nIt's worse than I imagined.",
+      "position": [
+        1025,
+        655
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_05.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0143",
+      "start_ms": 110,
+      "end_ms": 5660,
+      "en": "Coming back alive is enough.\nBe glad you're a coward.",
+      "position": [
+        210,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0100_0144",
+      "start_ms": 5660,
+      "end_ms": 9310,
+      "en": "The brave ones are\nalways first to die.",
+      "position": [
+        210,
+        650
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

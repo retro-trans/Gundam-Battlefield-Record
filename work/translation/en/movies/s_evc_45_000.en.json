@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_45_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0161_0110",
+      "start_ms": 4360,
+      "end_ms": 6070,
+      "en": "All air defenses in scanning range destroyed!"
+    },
+    {
+      "source": "$cpt_0161_0111",
+      "start_ms": 6070,
+      "end_ms": 8680,
+      "en": "Wait! There's still one left!"
+    },
+    {
+      "source": "$cpt_0161_0112",
+      "start_ms": 8680,
+      "end_ms": 9700,
+      "en": "Where?!"
+    },
+    {
+      "source": "$cpt_0161_0113",
+      "start_ms": 9700,
+      "end_ms": 13150,
+      "en": "Commander, get clear! There's no time!"
+    },
+    {
+      "source": "$cpt_0161_0114",
+      "start_ms": 13150,
+      "end_ms": 14920,
+      "en": "Send me the coordinates!"
+    },
+    {
+      "source": "$cpt_0161_0115",
+      "start_ms": 14920,
+      "end_ms": 16360,
+      "en": "Sent!"
+    },
+    {
+      "source": "$cpt_0161_0116",
+      "start_ms": 16360,
+      "end_ms": 18760,
+      "en": "I'll go!"
+    },
+    {
+      "source": "$cpt_0161_0117",
+      "start_ms": 18760,
+      "end_ms": 20080,
+      "en": "Let me!"
+    },
+    {
+      "source": "$cpt_0161_0118",
+      "start_ms": 20080,
+      "end_ms": 22000,
+      "en": "Colonel, you can't mean...!"
+    },
+    {
+      "source": "$cpt_0161_0119",
+      "start_ms": 22000,
+      "end_ms": 24970,
+      "en": "I'm the only one who can make it."
+    },
+    {
+      "source": "$cpt_0161_0120",
+      "start_ms": 24970,
+      "end_ms": 27600,
+      "en": "The rest is up to you, Major Blanke!"
+    },
+    {
+      "source": "$cpt_0161_0121",
+      "start_ms": 35850,
+      "end_ms": 41940,
+      "en": "Those Federation fools got comfortable\nin their false peace. I'll show them!"
+    },
+    {
+      "source": "$cpt_0161_0122",
+      "start_ms": 41940,
+      "end_ms": 44380,
+      "en": "Glory to Zeon!"
+    },
+    {
+      "source": "$cpt_0161_0123",
+      "start_ms": 56180,
+      "end_ms": 57580,
+      "en": "Fall back."
+    },
+    {
+      "source": "$cpt_0161_0124",
+      "start_ms": 57580,
+      "end_ms": 59740,
+      "en": "We're leaving the other units to die?!"
+    },
+    {
+      "source": "$cpt_0161_0125",
+      "start_ms": 59970,
+      "end_ms": 61550,
+      "en": "Don't make me say it twice!"
+    }
+  ]
+}

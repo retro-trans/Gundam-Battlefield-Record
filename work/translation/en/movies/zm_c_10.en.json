@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_10.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0156_0077",
+      "start_ms": 110,
+      "end_ms": 1830,
+      "en": "We're through\ntheir line!",
+      "position": [
+        178,
+        400
+      ]
+    },
+    {
+      "source": "$cpt_0156_0078",
+      "start_ms": 1875,
+      "end_ms": 5450,
+      "en": "Keep moving.\nDon't give them time\nto come after us!",
+      "position": [
+        1071,
+        650
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_61_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0115_0025",
+      "start_ms": 4650,
+      "end_ms": 7200,
+      "en": "Captain Courand! Enemy incoming! Dodge!"
+    },
+    {
+      "source": "$cpt_0115_0026",
+      "start_ms": 7200,
+      "end_ms": 9150,
+      "en": "Taking out that ship comes first!"
+    },
+    {
+      "source": "$cpt_0115_0024",
+      "start_ms": 12980,
+      "end_ms": 14200,
+      "en": "I've got it!"
+    },
+    {
+      "source": "$cpt_0115_0028",
+      "start_ms": 14950,
+      "end_ms": 16300,
+      "en": "Go down already!"
+    }
+  ]
+}

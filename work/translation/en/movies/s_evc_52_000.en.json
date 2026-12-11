@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_52_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0150_0000",
+      "start_ms": 17700,
+      "end_ms": 22130,
+      "en": "Lieutenant Ailos Bade here.\nI've reached my assigned position."
+    },
+    {
+      "source": "$cpt_0150_0001",
+      "start_ms": 22130,
+      "end_ms": 25400,
+      "en": "R-roger. Hold your position."
+    },
+    {
+      "source": "$cpt_0150_0002",
+      "start_ms": 25400,
+      "end_ms": 27550,
+      "en": "Lieutenant Fritz, how about you?"
+    },
+    {
+      "source": "$cpt_0150_0003",
+      "start_ms": 27810,
+      "end_ms": 30220,
+      "en": "I'm in position too."
+    },
+    {
+      "source": "$cpt_0150_0004",
+      "start_ms": 30220,
+      "end_ms": 33750,
+      "en": "C-Commander, we're ready."
+    },
+    {
+      "source": "$cpt_0150_0005",
+      "start_ms": 33750,
+      "end_ms": 35080,
+      "en": "Estelle Firine."
+    },
+    {
+      "source": "$cpt_0150_0006",
+      "start_ms": 35080,
+      "end_ms": 36340,
+      "en": "Y-yes, sir!"
+    },
+    {
+      "source": "$cpt_0150_0007",
+      "start_ms": 36340,
+      "end_ms": 38230,
+      "en": "Just do what you did in training."
+    },
+    {
+      "source": "$cpt_0150_0008",
+      "start_ms": 38230,
+      "end_ms": 41980,
+      "en": "S-sorry. I know you're counting on me\nfor a mission this important."
+    },
+    {
+      "source": "$cpt_0150_0009",
+      "start_ms": 41980,
+      "end_ms": 45970,
+      "en": "Ailos, Fritz, ready?"
+    },
+    {
+      "source": "$cpt_0150_0011",
+      "start_ms": 45970,
+      "end_ms": 50230,
+      "en": "We've suffered every indignity to get here."
+    },
+    {
+      "source": "$cpt_0150_0012",
+      "start_ms": 50230,
+      "end_ms": 55380,
+      "en": "We were denied the right to fight or die,\ncondemned to live in disgrace."
+    },
+    {
+      "source": "$cpt_0150_0013",
+      "start_ms": 55380,
+      "end_ms": 60120,
+      "en": "But we endured it all..."
+    },
+    {
+      "source": "$cpt_0150_0013",
+      "start_ms": 60120,
+      "end_ms": 63020,
+      "en": "...because Varuna's Tears gave us hope."
+    },
+    {
+      "source": "$cpt_0150_0014",
+      "start_ms": 63020,
+      "end_ms": 64720,
+      "en": "The time has come."
+    },
+    {
+      "source": "$cpt_0150_0015",
+      "start_ms": 64720,
+      "end_ms": 69220,
+      "en": "We, the Invisible Knights,\nwill restore Zeon to glory."
+    },
+    {
+      "source": "$cpt_0150_0016",
+      "start_ms": 69220,
+      "end_ms": 70300,
+      "en": "- Roger.\n- Roger."
+    },
+    {
+      "source": "$cpt_0150_0018",
+      "start_ms": 70300,
+      "end_ms": 72930,
+      "en": "Commander, it's time."
+    },
+    {
+      "source": "$cpt_0150_0019",
+      "start_ms": 72930,
+      "end_ms": 75720,
+      "en": "Invisible Knights, move out."
+    }
+  ],
+  "cards": [
+    {
+      "source": "date and location card",
+      "start_ms": 2168,
+      "end_ms": 8008,
+      "position": [
+        646,
+        670
+      ],
+      "en": "June 1   1825   Northern Arabian Peninsula"
+    },
+    {
+      "source": "Federation base card",
+      "start_ms": 10110,
+      "end_ms": 15749,
+      "position": [
+        650,
+        670
+      ],
+      "en": "Earth Federation Forces’ Arabian Theater Base"
+    }
+  ]
+}

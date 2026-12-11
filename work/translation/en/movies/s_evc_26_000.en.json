@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_26_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0117_0001",
+      "start_ms": 1530,
+      "end_ms": 6150,
+      "en": "Send the mobile suits in. Take out the enemy\nand secure the mass driver."
+    },
+    {
+      "source": "$cpt_0117_0002",
+      "start_ms": 6610,
+      "end_ms": 10300,
+      "en": "I'm sorry to send you all\ninto something this dangerous."
+    },
+    {
+      "source": "$cpt_0117_0003",
+      "start_ms": 10730,
+      "end_ms": 13780,
+      "en": "Doing the impossible is what we do best, isn't it?"
+    },
+    {
+      "source": "$cpt_0117_0004",
+      "start_ms": 14500,
+      "end_ms": 16930,
+      "en": "We'll do it our way, right to the end."
+    },
+    {
+      "source": "$cpt_0117_0005",
+      "start_ms": 17120,
+      "end_ms": 21480,
+      "en": "The mass driver belongs to all humanity.\nI'm with the captain."
+    },
+    {
+      "source": "$cpt_0117_0006",
+      "start_ms": 22230,
+      "end_ms": 25770,
+      "en": "All of you... Thank you for your courage."
+    },
+    {
+      "source": "$cpt_0117_0007",
+      "start_ms": 26050,
+      "end_ms": 28650,
+      "en": "Phantom Sweep Corps, sortie!"
+    },
+    {
+      "source": "$cpt_0117_0008",
+      "start_ms": 29120,
+      "end_ms": 33330,
+      "en": "This mission only counts as a success\nif everyone comes back. Understood?"
+    },
+    {
+      "source": "$cpt_0117_0009",
+      "start_ms": 33950,
+      "end_ms": 34900,
+      "en": "Understood."
+    },
+    {
+      "source": "$cpt_0117_0010",
+      "start_ms": 35030,
+      "end_ms": 36000,
+      "en": "Roger."
+    },
+    {
+      "source": "$cpt_0117_0013",
+      "start_ms": 36910,
+      "end_ms": 39110,
+      "en": "Phantom Sweep Corps, launching!"
+    }
+  ]
+}

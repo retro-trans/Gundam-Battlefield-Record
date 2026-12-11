@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_60_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0115_0000",
+      "start_ms": 6400,
+      "end_ms": 10920,
+      "en": "Captain Courand, this suit can catch up to the target."
+    },
+    {
+      "source": "$cpt_0115_0001",
+      "start_ms": 10920,
+      "end_ms": 13460,
+      "en": "The rest is up to you."
+    },
+    {
+      "source": "$cpt_0115_0002",
+      "start_ms": 13460,
+      "end_ms": 15360,
+      "en": "Understood."
+    },
+    {
+      "source": "$cpt_0115_0003",
+      "start_ms": 27180,
+      "end_ms": 29200,
+      "en": "7th Gundam, launching!"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_99_005.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 300,
+      "end_ms": 3720,
+      "source": "$cpt_0167_0128",
+      "en": "I've looked up at the sky\nevery night since I came to Earth."
+    },
+    {
+      "start_ms": 3720,
+      "end_ms": 7460,
+      "source": "$cpt_0167_0129",
+      "en": "But I still haven't found Varuna's Tears."
+    },
+    {
+      "start_ms": 7460,
+      "end_ms": 11210,
+      "source": "$cpt_0167_0130",
+      "en": "For now, I think that's all right."
+    },
+    {
+      "start_ms": 11210,
+      "end_ms": 16850,
+      "source": "$cpt_0167_0131",
+      "en": "There's enough grief in the world\nwithout the sky crying too."
+    },
+    {
+      "start_ms": 16850,
+      "end_ms": 23160,
+      "source": "$cpt_0167_0132",
+      "en": "Crying and laughing are for those of us\nwho are alive, after all."
+    }
+  ]
+}

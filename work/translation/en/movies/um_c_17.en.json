@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_17.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 270,
+      "end_ms": 2060,
+      "source": "$cpt_0108_0007",
+      "en": "Lieutenant, get behind me."
+    },
+    {
+      "start_ms": 2060,
+      "end_ms": 2940,
+      "source": "$cpt_0108_0008",
+      "en": "Are you serious?"
+    },
+    {
+      "start_ms": 2940,
+      "end_ms": 6270,
+      "source": "$cpt_0108_0009",
+      "en": "I've given you reason to shoot me."
+    },
+    {
+      "start_ms": 6270,
+      "end_ms": 9200,
+      "source": "$cpt_0108_0010",
+      "en": "...I have no reason to shoot you."
+    },
+    {
+      "start_ms": 9200,
+      "end_ms": 12090,
+      "source": "$cpt_0108_0011",
+      "en": "Then I'll trust you to watch my back."
+    },
+    {
+      "start_ms": 12090,
+      "end_ms": 13340,
+      "source": "$cpt_0108_0012",
+      "en": "Yes... I'll cover you."
+    }
+  ]
+}

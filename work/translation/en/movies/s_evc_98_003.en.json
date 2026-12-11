@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_003.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 150,
+      "end_ms": 5770,
+      "en": "A month has passed since we formed Phantom Sweep\nand began our first mission."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 5770,
+      "end_ms": 10970,
+      "en": "I stopped keeping count when our sorties\nhit double digits."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 10970,
+      "end_ms": 17290,
+      "en": "In all that time, the news hasn't reported\neven a hint of the fighting."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 17290,
+      "end_ms": 21460,
+      "en": "The bells of a false peace ring around the world."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 21460,
+      "end_ms": 24180,
+      "en": "It's the Earth Federation government ringing them."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 24180,
+      "end_ms": 27400,
+      "en": "The world keeps looking away..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 27400,
+      "end_ms": 30580,
+      "en": "...from the lives lost on the battlefield again today."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 30580,
+      "end_ms": 35000,
+      "en": "From the fact that the war still goes on."
+    }
+  ]
+}

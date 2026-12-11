@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0000.xmb": {
+      "2080": "This is where you find out how good you really are.",
+      "2084": "I guess this is no time for jokes.",
+      "2088": "If I were you, I'd go back for supplies.",
+      "2092": "You can fight through that, Captain. Right?",
+      "2096": "Captain!",
+      "2100": "The captain's suit? You've got to be kidding..."
+    }
+  }
+}

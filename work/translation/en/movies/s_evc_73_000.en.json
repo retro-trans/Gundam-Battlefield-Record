@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_73_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0104_0104",
+      "start_ms": 30,
+      "end_ms": 2190,
+      "en": "Captain Courand,\nurgent orders!",
+      "position": [
+        270,
+        647
+      ]
+    },
+    {
+      "source": "$cpt_0104_0105",
+      "start_ms": 2190,
+      "end_ms": 6010,
+      "en": "An enemy unit raided\na military factory\nfor arms and ammo.",
+      "position": [
+        270,
+        647
+      ]
+    },
+    {
+      "source": "$cpt_0104_0105",
+      "start_ms": 6010,
+      "end_ms": 9000,
+      "en": "They appear to have\nescaped underwater.",
+      "position": [
+        270,
+        647
+      ]
+    },
+    {
+      "source": "$cpt_0104_0106",
+      "start_ms": 9000,
+      "end_ms": 12020,
+      "en": "Pursue them and\nrecover the supplies.",
+      "position": [
+        270,
+        647
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

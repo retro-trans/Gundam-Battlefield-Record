@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0354.xmb": {
+      "4": "The second hit in a combo deals 10 percent more damage.",
+      "8": "The third hit in a combo deals 30 percent more damage.",
+      "12": "Practice with the Heat Hawk\nuntil the timer at the top center runs out.",
+      "16": "Press Triangle to swing the Heat Hawk.",
+      "20": "Lock on as you would with a ranged weapon.\nWhen locked on, you close in as you attack.",
+      "24": "Standard melee weapons can chain up to three hits.\nLater hits in the chain do more damage.",
+      "28": "Melee 1 - Melee Weapon Basics\nThese instructions use the default controls.",
+      "32": "You have to get close to land a melee hit.\nMelee hits hard and you can use it indefinitely.",
+      "36": "This exercise's Zaku I is equipped with a Heat Hawk.\nPress Triangle to use it.",
+      "40": "Let's begin the exercise.",
+      "80": "Melee weapons can attack indefinitely.\nKeep attacking without worrying about ammo.",
+      "84": "Charged melee attacks knock enemies down.\nLook for a chance to follow up while they're down."
+    },
+    "game/language/lang_file_jp04_0355.xmb": {
+      "80": "Crouching gradually restores AP.\nUse cover to avoid fire while you recover.",
+      "84": "Time's up.\nThat concludes training. Well done.",
+      "88": "Boost the instant you take a hit\nto avoid being knocked down or staggered.",
+      "92": "Use obstacles to avoid enemy fire.\nMove behind cover and press L3 to crouch.",
+      "96": "Practice until the timer\nat the top center runs out.",
+      "100": "Dodge an incoming attack with a boost.\nMove left, right, or back and double-tap Cross."
+    },
+    "game/language/lang_file_jp04_0356.xmb": {
+      "4": "Begin the exercise.\nDestroy all enemy mobile suits on the map.",
+      "8": "Press Triangle to use the beam sword.",
+      "12": "Tap Triangle four times in succession\nto follow up with a Spike Shield hit.",
+      "16": "The Spike Shield can strike enemies,\nbut it offers less protection than a standard shield.",
+      "20": "You can still block most of the damage\nby pressing L1 to guard.",
+      "24": "Try a Melee Booster\nto make your melee attacks even stronger.",
+      "28": "An Apogee Motor or Propellant Tank\ncan help you close in on enemies faster.",
+      "32": "Prioritize ranged damage, melee, or survival.\nFind the setup that suits you.",
+      "36": "All mobile suits destroyed.\nThat concludes training. Well done.",
+      "40": "Rare custom parts can be hard to find.\nFor now, try out what customization can do.",
+      "44": "Begin the exercise.\nDestroy all enemy mobile suits on the map.",
+      "48": "There's enough output for two beam rifles,\nso we've equipped two at the same time.",
+      "52": "Customize it to this extent\nand it can even beat a Gundam.",
+      "56": "The Zaku I for this exercise is fitted with\nseveral Additional Generator parts.",
+      "60": "The higher generator output\nlets the Zaku I equip beam rifles.",
+      "64": "Special Training 1 - Customization\nThese instructions use the default controls.",
+      "68": "Install custom parts on your mobile suit\nto improve its performance.",
+      "72": "R1 fires your two beam rifles.\nYou can fire both beams at once.",
+      "76": "You can still use charge attacks as usual.\nA charged shot hits especially hard.",
+      "80": "Strike three times with the beam sword,\nthen follow up with a Spike Shield hit.",
+      "84": "Equip a Spike Shield for melee\nand you'll be even more effective up close.",
+      "88": "Use an Armor Reinforcement Unit to raise AP\nand make up for the reduced defense.",
+      "92": "Dual rifles are powerful,\nbut you give up your shield and lose defense.",
+      "96": "For longer firefights, try a Spare Magazine or\nSpare EN Pack to increase your ammo supply.",
+      "100": "If ranged damage is your priority,\ntry a Shooting Booster for stronger shots.",
+      "104": "All mobile suits destroyed.\nThat concludes Customization 1.",
+      "108": "Try customizing your mobile suit\nto suit your combat style and the mission.",
+      "112": "Upgrading the generator\nlets you equip a beam sword.",
+      "116": "Special Training 2 - Customization"
+    },
+    "game/language/lang_file_jp04_0357.xmb": {
+      "132": "As squad leader,\nyou can issue orders to both wingmates.",
+      "136": "Squad Training 1 - Wingmate Commands\nThese instructions use the default controls.",
+      "140": "The controls are simple. Try them out.\nLet's begin the exercise.",
+      "144": "Press Up, Down, Left, or Right on the D-pad\nto give your wingmates an order."
+    }
+  }
+}

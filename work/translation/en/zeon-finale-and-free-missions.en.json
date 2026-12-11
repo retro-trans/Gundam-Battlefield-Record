@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0167.xmb": {
+      "92": "Let's bring this long trip to an end.",
+      "96": "Right now, let's focus on winning.",
+      "100": "It's quiet on the Moon. Fitting place to settle this.",
+      "104": "They're hitting us hard. But we can handle this.",
+      "108": "We came this far to win and make it home alive.",
+      "252": "That lead suit looks familiar...",
+      "256": "The Federation's white suit...",
+      "276": "The one that could take on the Red Comet...",
+      "280": "An enemy like that...",
+      "284": "You Federation dogs don't understand a thing.\nStay out of our way!",
+      "288": "Fritz! Lend me your strength!",
+      "292": "It's simple enough.\nWhoever wins here decides everything.",
+      "296": "We can finish it here.",
+      "300": "Just what I'd expect from the hyenas.",
+      "304": "They really won't let up.",
+      "308": "I didn't think they'd come after us this far.",
+      "312": "It's got a different pilot anyway!",
+      "316": "So many people have died.\nI can't afford to lose here.",
+      "320": "I'll beat you here and settle this once and for all.",
+      "324": "Surely you know how much it hurts\nto lose someone.",
+      "328": "So many people have died.\nThey're still dying. How can you still not see it?!",
+      "332": "There's no way the Invisible Knights will lose.",
+      "336": "Commander! We're going to win!",
+      "340": "Why are you getting in our way?!",
+      "344": "Who cares about the Federation's white suit?!",
+      "348": "Drop dead, you hyenas!",
+      "352": "Don't let anyone else die!",
+      "356": "I'll put an end to all of it.",
+      "360": "Chief Mechanic Christo, I'll fight for you too.",
+      "364": "Their forces are starting to run out.",
+      "368": "We're ending this here.",
+      "372": "Look away for a second and you're done.",
+      "380": "We're fighting to end the fighting.\nEven if that's a contradiction...",
+      "384": "We'll have to take them down to stop them.",
+      "388": "If they come at us, we shoot or we're dead.",
+      "392": "You're down to one unit,\nand you still won't quit?",
+      "400": "Damn it. This fight makes me sick.",
+      "428": "I swore it when I said goodbye to her!",
+      "432": "Why do you fight? How can you fight for the Federation?!",
+      "436": "I've got my own reasons I can't lose!",
+      "440": "It's her wish too!",
+      "444": "You can't stop it on your own!",
+      "456": "How can you fight that hard\nand still ignore what really matters?!",
+      "460": "So many gave their lives for Varuna's Tears!",
+      "468": "You knew her! How could you do this?!",
+      "480": "I've got a promise to keep too.",
+      "484": "I'll live to put an end to the fighting!",
+      "488": "You're the first one she told, aren't you?!",
+      "492": "She wouldn't want a fake shooting star!"
+    },
+    "game/language/lang_file_jp04_0169.xmb": {
+      "4": "Enemy force spotted! Begin hit-and-run attacks now!",
+      "8": "All enemy units confirmed eliminated. Mission complete.",
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0170.xmb": {
+      "4": "Enemy force spotted! Begin hit-and-run attacks now!",
+      "8": "All enemy units confirmed eliminated. Mission complete.",
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0173.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Begin hit-and-run attacks now!",
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0175.xmb": {
+      "8": "Enemy force spotted!\nBegin hit-and-run attacks now!",
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0177.xmb": {
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0180.xmb": {
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0182.xmb": {
+      "12": "It looks like the enemy spotted us. Take them out quickly.",
+      "16": "Attack the enemy force and wipe them out."
+    },
+    "game/language/lang_file_jp04_0171.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Wipe them out!",
+      "12": "Attack before the enemy can set up its defenses.",
+      "16": "Attack as soon as you spot the enemy."
+    },
+    "game/language/lang_file_jp04_0179.xmb": {
+      "12": "Attack before the enemy can set up its defenses.",
+      "16": "Attack as soon as you spot the enemy."
+    },
+    "game/language/lang_file_jp04_0181.xmb": {
+      "12": "Attack before the enemy can set up its defenses.",
+      "16": "Attack as soon as you spot the enemy."
+    },
+    "game/language/lang_file_jp04_0172.xmb": {
+      "12": "Attack the defenders now!",
+      "16": "We've done enough damage to the defenders.\nWithdraw and watch for pursuit.",
+      "20": "Begin the diversion."
+    },
+    "game/language/lang_file_jp04_0174.xmb": {
+      "12": "Attack the defenders now!",
+      "16": "We've done enough damage to the defenders.\nWithdraw and watch for pursuit.",
+      "20": "Begin the diversion."
+    },
+    "game/language/lang_file_jp04_0176.xmb": {
+      "20": "Begin the diversion."
+    },
+    "game/language/lang_file_jp04_0184.xmb": {
+      "20": "Begin the diversion."
+    }
+  }
+}

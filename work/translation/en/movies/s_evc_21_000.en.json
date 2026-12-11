@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_21_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0111_0058",
+      "start_ms": 310,
+      "end_ms": 2110,
+      "en": "Confirmed. The enemy force has gone quiet."
+    },
+    {
+      "source": "$cpt_0111_0059",
+      "start_ms": 2110,
+      "end_ms": 4480,
+      "en": "Augusta Base is secure."
+    },
+    {
+      "source": "$cpt_0111_0060",
+      "start_ms": 4480,
+      "end_ms": 5630,
+      "en": "It's over..."
+    },
+    {
+      "source": "$cpt_0111_0061",
+      "start_ms": 5630,
+      "end_ms": 9670,
+      "en": "Now they'll throw even crazier jobs at us."
+    },
+    {
+      "source": "$cpt_0111_0062",
+      "start_ms": 9670,
+      "end_ms": 13900,
+      "en": "I won't complain if it comes with more hazard pay."
+    },
+    {
+      "source": "$cpt_0111_0063",
+      "start_ms": 13900,
+      "end_ms": 16360,
+      "en": "I'll pay off my debts that much faster."
+    },
+    {
+      "source": "$cpt_0111_0064",
+      "start_ms": 16360,
+      "end_ms": 19180,
+      "en": "If anyone else dies..."
+    },
+    {
+      "source": "$cpt_0111_0065",
+      "start_ms": 19180,
+      "end_ms": 20900,
+      "en": "What's wrong?"
+    },
+    {
+      "source": "$cpt_0111_0066",
+      "start_ms": 20900,
+      "end_ms": 24140,
+      "en": "Is that an enemy transport?"
+    },
+    {
+      "source": "$cpt_0111_0067",
+      "start_ms": 24140,
+      "end_ms": 28720,
+      "en": "Could the nuke be on board?!"
+    },
+    {
+      "source": "$cpt_0111_0068",
+      "start_ms": 29550,
+      "end_ms": 30950,
+      "en": "All units, get clear!"
+    },
+    {
+      "source": "$cpt_0111_0069",
+      "start_ms": 30950,
+      "end_ms": 34200,
+      "en": "Captain Courand, what are you doing?!"
+    },
+    {
+      "source": "$cpt_0111_0070",
+      "start_ms": 38000,
+      "end_ms": 43525,
+      "en": "I've seen enough people die."
+    },
+    {
+      "source": "$cpt_0111_0071",
+      "start_ms": 43525,
+      "end_ms": 45875,
+      "en": "Come back! If you die too...!"
+    },
+    {
+      "source": "$cpt_0111_0072",
+      "start_ms": 45875,
+      "end_ms": 47800,
+      "en": "Captain!"
+    },
+    {
+      "source": "$cpt_0111_0073",
+      "start_ms": 47800,
+      "end_ms": 49040,
+      "en": "Captain Courand!"
+    },
+    {
+      "source": "$cpt_0111_0074",
+      "start_ms": 49040,
+      "end_ms": 50600,
+      "en": "Captain!"
+    },
+    {
+      "source": "$cpt_0111_0075",
+      "start_ms": 55300,
+      "end_ms": 59145,
+      "en": "It's all right. I'm still alive."
+    },
+    {
+      "source": "$cpt_0111_0076",
+      "start_ms": 59145,
+      "end_ms": 62520,
+      "en": "Yes, you're alive..."
+    },
+    {
+      "source": "$cpt_0111_0077",
+      "start_ms": 62520,
+      "end_ms": 64525,
+      "en": "No, it isn't over!"
+    },
+    {
+      "source": "$cpt_0111_0078",
+      "start_ms": 64525,
+      "end_ms": 65405,
+      "en": "Cherie... What are you doing?"
+    },
+    {
+      "source": "$cpt_0111_0079",
+      "start_ms": 65405,
+      "end_ms": 68405,
+      "en": "We have to withdraw! We're out of time!"
+    },
+    {
+      "source": "$cpt_0111_0080",
+      "start_ms": 70000,
+      "end_ms": 71645,
+      "en": "The stars will rain down here..."
+    },
+    {
+      "source": "$cpt_0111_0081",
+      "start_ms": 71645,
+      "end_ms": 73525,
+      "en": "Stars raining down...?"
+    },
+    {
+      "source": "$cpt_0111_0081",
+      "start_ms": 73525,
+      "end_ms": 76895,
+      "en": "Cherie Allison, is it you?!"
+    },
+    {
+      "source": "$cpt_0111_0083",
+      "start_ms": 76895,
+      "end_ms": 80935,
+      "en": "Captain Courand! Don't let Cherie Allison get away!"
+    },
+    {
+      "source": "$cpt_0111_0083",
+      "start_ms": 80935,
+      "end_ms": 83000,
+      "en": "She's the spy!"
+    },
+    {
+      "source": "$cpt_0111_0085",
+      "start_ms": 91400,
+      "end_ms": 94480,
+      "en": "What did you mean just now?"
+    },
+    {
+      "source": "$cpt_0111_0086",
+      "start_ms": 94680,
+      "end_ms": 96280,
+      "en": "It's time..."
+    },
+    {
+      "source": "$cpt_0111_0087",
+      "start_ms": 101600,
+      "end_ms": 104625,
+      "en": "No... How can that be?"
+    },
+    {
+      "source": "$cpt_0111_0088",
+      "start_ms": 104625,
+      "end_ms": 107520,
+      "en": "Nothing's happening."
+    },
+    {
+      "source": "$cpt_0111_0089",
+      "start_ms": 107520,
+      "end_ms": 113650,
+      "en": "Captain Courand, take Lieutenant Cherie Allison\ninto custody!"
+    }
+  ],
+  "timing_review_open": [
+    "Speech recognition joins long pauses to several lines. The start of the late question and Cherie's reaction remain estimated."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "movie": "movie/dummy.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Stock placeholder dialogue",
+      "start_ms": 1730,
+      "end_ms": 3980,
+      "en": "If I can draw him into close combat...",
+      "position": [
+        650,
+        522
+      ]
+    },
+    {
+      "source": "Stock placeholder dialogue",
+      "start_ms": 3980,
+      "end_ms": 6780,
+      "en": "Th-this guy... Fall back!",
+      "position": [
+        650,
+        522
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "source": "Production note in stock placeholder",
+      "start_ms": 10,
+      "end_ms": 6880,
+      "position": [
+        640,
+        197
+      ],
+      "en": "Replace when the final cut is ready"
+    },
+    {
+      "source": "Footage label in stock placeholder",
+      "start_ms": 10,
+      "end_ms": 6880,
+      "position": [
+        640,
+        718
+      ],
+      "en": "Temporary footage"
+    }
+  ],
+  "timing_review_open": [
+    "One stammered phrase in the second line is indistinct. The retreat order is audible."
+  ]
+}

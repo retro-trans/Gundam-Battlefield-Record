@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_21.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0157_0172",
+      "start_ms": 100,
+      "end_ms": 2500,
+      "en": "Fritz, you damn idiot."
+    },
+    {
+      "source": "$cpt_0157_0173",
+      "start_ms": 2500,
+      "end_ms": 3220,
+      "en": "Ailos..."
+    },
+    {
+      "source": "$cpt_0157_0174",
+      "start_ms": 3220,
+      "end_ms": 5760,
+      "en": "I let my guard down. I'm sorry."
+    },
+    {
+      "source": "$cpt_0157_0177",
+      "start_ms": 5760,
+      "end_ms": 10220,
+      "en": "Fritz... I'll carry your hopes with me to the end."
+    },
+    {
+      "source": "$cpt_0157_0178",
+      "start_ms": 10220,
+      "end_ms": 12000,
+      "en": "Tatiana..."
+    }
+  ]
+}

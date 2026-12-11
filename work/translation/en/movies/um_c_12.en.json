@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_12.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 130,
+      "end_ms": 880,
+      "source": "$cpt_0102_0119",
+      "en": "Lieutenant Carter.",
+      "position": [
+        1070,
+        675
+      ]
+    },
+    {
+      "start_ms": 880,
+      "end_ms": 3310,
+      "source": "$cpt_0102_0120",
+      "en": "Yes, sir? What is it?",
+      "position": [
+        214,
+        387
+      ]
+    },
+    {
+      "start_ms": 3310,
+      "end_ms": 5470,
+      "source": "$cpt_0102_0121",
+      "en": "Don't go off on your\nown like that again.",
+      "position": [
+        1070,
+        675
+      ]
+    },
+    {
+      "start_ms": 5470,
+      "end_ms": 6560,
+      "source": "$cpt_0102_0122",
+      "en": "What do you mean,\non my own?",
+      "position": [
+        214,
+        387
+      ]
+    },
+    {
+      "start_ms": 6560,
+      "end_ms": 10250,
+      "source": "$cpt_0102_0123",
+      "en": "I've lost enough people\nunder my command.",
+      "position": [
+        1070,
+        675
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

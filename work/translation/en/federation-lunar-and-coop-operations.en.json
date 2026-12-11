@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0263.xmb": {
+      "24": "The third wave is off radar! Rout the rest!",
+      "20": "Confirmed! All enemy units are down!\nThat's it. The operation was a success.",
+      "16": "New contacts on radar! Crush them!",
+      "12": "The second wave is down! Get ready for the next one!",
+      "8": "The enemy has used the terrain\nto set up several lines of defense.",
+      "4": "Break through their lines and wipe out every enemy unit.",
+      "28": "We've located a Zeon remnant base\nin the mountains on the Moon.",
+      "36": "The enemy is amassing a large force.\nWe need to drive them out immediately.",
+      "32": "Head for the mountains now and wipe out the enemy force."
+    },
+    "game/language/lang_file_jp04_0264.xmb": {
+      "24": "The operation was a success.\nLeave the cleanup to the units behind you and pull out.",
+      "20": "The enemy is off radar. No sign of reinforcements.",
+      "16": "Enemy strength is down to 20%!",
+      "12": "Enemy strength is down to 50%!",
+      "8": "Enemy reinforcements! Be careful how you engage!",
+      "4": "Make it your first priority to destroy\nthe gun emplacements around the mass driver.",
+      "32": "Zeon remnants have seized the mass driver launch facility.",
+      "28": "The mass driver was built to carry freight.\nThey plan to use it as a weapon.",
+      "40": "Move in now, clear out the Zeon remnants, and retake the mass driver.",
+      "36": "The launch facility is defended by numerous gun emplacements.",
+      "44": "Watch for shelling as you clear out the enemy."
+    },
+    "game/language/lang_file_jp04_0265.xmb": {
+      "72": "Augusta Base is under heavy fire from enemy mobile suits.",
+      "80": "The enemy means to destroy\nour radar domes with that shelling.",
+      "76": "Sortie for Augusta Base immediately and defend the radar.",
+      "36": "Another radar's been destroyed! What are you doing?",
+      "28": "Another radar's been destroyed! What are you doing?",
+      "32": "All radar sites destroyed.\nThe operation has failed.",
+      "52": "The enemy is staying outside the base\nand keeping up its long-range fire.",
+      "48": "We have to stay inside the base, too,\nto defend the radar domes.",
+      "44": "Watch for incoming fire and pick off the enemy.",
+      "40": "The enemy is inside the base! Intercept them now!",
+      "68": "Stop their advance, no matter what happens.",
+      "64": "They stormed the base we're defending.\nMake them regret it.",
+      "60": "Enemy aircraft are closing in.\nShoot them down before they bomb the radar domes!",
+      "56": "They've destroyed a radar! Intercept them now!",
+      "24": "They've destroyed a radar! Intercept them now!",
+      "16": "The radar installations are undamaged. A perfect victory.",
+      "20": "Mission complete. Return to base.",
+      "12": "Mission complete. Return to base.",
+      "8": "We managed to save some of the radar installations.",
+      "4": "Confirmed. The enemy force has been wiped out."
+    },
+    "game/language/lang_file_jp04_0269.xmb": {
+      "12": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "4": "Mission complete. Victory is ours.",
+      "28": "An enemy force is approaching.",
+      "24": "Begin the interception mission.",
+      "20": "You command the defense units and gun emplacements.",
+      "16": "Coordinate with them as you carry out the mission."
+    },
+    "game/language/lang_file_jp04_0319.xmb": {
+      "12": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "4": "Mission complete. Victory is ours.",
+      "28": "An enemy force is approaching.",
+      "24": "Begin the interception mission.",
+      "20": "You command the defense units and gun emplacements.",
+      "16": "Coordinate with them as you carry out the mission."
+    },
+    "game/language/lang_file_jp04_0270.xmb": {
+      "16": "The enemy force has been wiped out.",
+      "4": "There's no sign of reinforcements.",
+      "8": "Mission complete. Victory is ours.",
+      "48": "Our allied units are being pushed back.",
+      "44": "At this rate, we're going to lose.",
+      "56": "Reunite our scattered units and turn the battle around.",
+      "52": "You've linked up with an allied unit.",
+      "32": "Hurry and regroup with the other units.",
+      "28": "An allied unit is down. Our strength is dropping.",
+      "40": "We've lost another allied unit.",
+      "36": "Our strength is below 50%. We can't keep this up.",
+      "24": "Our allies have taken losses. We can't afford any more.",
+      "20": "Our strength has dropped below 80%.",
+      "12": "I'm afraid the mission has failed."
+    },
+    "game/language/lang_file_jp04_0320.xmb": {
+      "16": "The enemy force has been wiped out.",
+      "4": "There's no sign of reinforcements.",
+      "8": "Mission complete. Victory is ours.",
+      "48": "Our allied units are being pushed back.",
+      "44": "At this rate, we're going to lose.",
+      "56": "Reunite our scattered units and turn the battle around.",
+      "52": "You've linked up with an allied unit.",
+      "32": "Hurry and regroup with the other units.",
+      "28": "An allied unit is down. Our strength is dropping.",
+      "40": "We've lost another allied unit.",
+      "36": "Our strength is below 50%. We can't keep this up.",
+      "24": "Our allies have taken losses. We can't afford any more.",
+      "20": "Our strength has dropped below 80%.",
+      "12": "I'm afraid the mission has failed."
+    },
+    "game/language/lang_file_jp04_0271.xmb": {
+      "4": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "20": "Mission complete. Victory is ours.",
+      "12": "You've reached the combat zone.",
+      "16": "Clear out the enemy force."
+    },
+    "game/language/lang_file_jp04_0274.xmb": {
+      "4": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "20": "Mission complete. Victory is ours.",
+      "12": "You've reached the combat zone.",
+      "16": "Clear out the enemy force."
+    },
+    "game/language/lang_file_jp04_0276.xmb": {
+      "4": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "20": "Mission complete. Victory is ours.",
+      "12": "You've reached the combat zone.",
+      "16": "Clear out the enemy force."
+    },
+    "game/language/lang_file_jp04_0321.xmb": {
+      "4": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "20": "Mission complete. Victory is ours.",
+      "12": "You've reached the combat zone.",
+      "16": "Clear out the enemy force."
+    },
+    "game/language/lang_file_jp04_0324.xmb": {
+      "4": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "20": "Mission complete. Victory is ours.",
+      "12": "You've reached the combat zone.",
+      "16": "Clear out the enemy force."
+    },
+    "game/language/lang_file_jp04_0326.xmb": {
+      "4": "The enemy force has been wiped out.",
+      "8": "There's no sign of reinforcements.",
+      "20": "Mission complete. Victory is ours.",
+      "12": "You've reached the combat zone.",
+      "16": "Clear out the enemy force."
+    },
+    "game/language/lang_file_jp04_0272.xmb": {
+      "56": "You've reached the combat zone.",
+      "32": "The enemy is down.",
+      "36": "...Wait. There are still contacts.",
+      "40": "Move to intercept them.",
+      "88": "It looks like there were more enemies after all.",
+      "84": "This is probably the last fight.",
+      "96": "Good luck out there.",
+      "72": "The enemy's numbers are thinning.",
+      "68": "Use this opening to push the front line forward.",
+      "64": "We've got enemy contacts.",
+      "60": "Take them out quickly.",
+      "52": "Begin the sweep for enemy forces.",
+      "48": "It looks like the enemy has several lines of defense.",
+      "44": "Avoid risky fights. Make sure you take each enemy down."
+    },
+    "game/language/lang_file_jp04_0322.xmb": {
+      "56": "You've reached the combat zone.",
+      "32": "The enemy is down.",
+      "36": "...Wait. There are still contacts.",
+      "40": "Move to intercept them.",
+      "88": "It looks like there were more enemies after all.",
+      "84": "This is probably the last fight.",
+      "96": "Good luck out there.",
+      "72": "The enemy's numbers are thinning.",
+      "68": "Use this opening to push the front line forward.",
+      "64": "We've got enemy contacts.",
+      "60": "Take them out quickly.",
+      "52": "Begin the sweep for enemy forces.",
+      "48": "It looks like the enemy has several lines of defense.",
+      "44": "Avoid risky fights. Make sure you take each enemy down."
+    }
+  }
+}

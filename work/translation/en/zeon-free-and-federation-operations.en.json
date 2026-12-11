@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0175.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete."
+    },
+    "game/language/lang_file_jp04_0177.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Begin hit-and-run attacks now!"
+    },
+    "game/language/lang_file_jp04_0178.xmb": {
+      "20": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy units are approaching the defensive line.",
+      "4": "Intercept the enemy force inside the base!",
+      "16": "Intercept the enemy force inside the base!"
+    },
+    "game/language/lang_file_jp04_0179.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Wipe them out!"
+    },
+    "game/language/lang_file_jp04_0180.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Begin hit-and-run attacks now!"
+    },
+    "game/language/lang_file_jp04_0181.xmb": {
+      "8": "All enemy units confirmed eliminated. Mission complete.",
+      "4": "Enemy force spotted! Wipe them out!"
+    },
+    "game/language/lang_file_jp04_0182.xmb": {
+      "4": "All enemy units confirmed eliminated. Mission complete.",
+      "8": "Enemy force spotted! Begin hit-and-run attacks now!"
+    },
+    "game/language/lang_file_jp04_0183.xmb": {
+      "12": "All enemy units confirmed eliminated. Mission complete.",
+      "16": "Enemy units are approaching the defensive line.",
+      "4": "Intercept the enemy force inside the base!",
+      "8": "Intercept the enemy force inside the base!"
+    },
+    "game/language/lang_file_jp04_0176.xmb": {
+      "8": "We've done enough damage to the defenders.\nWithdraw and watch for pursuit.",
+      "4": "Attack the defenders now!"
+    },
+    "game/language/lang_file_jp04_0184.xmb": {
+      "12": "We've done enough damage to the defenders.\nWithdraw and watch for pursuit.",
+      "16": "Attack the defenders now!"
+    },
+    "game/language/lang_file_jp04_0250.xmb": {
+      "36": "Destroy the enemy before they damage the city!",
+      "32": "Multiple contacts! Enemy reinforcements! Intercept them!",
+      "28": "More reinforcements! Engage them!",
+      "24": "More enemies! They're coming from two directions!",
+      "20": "Damn it! Now they're coming from four directions!\nDo something about it!",
+      "16": "What are you doing? We're too late!\nThe city's already taking damage.",
+      "12": "Operation failed! Begin withdrawal!",
+      "8": "Enemy units destroyed. No sign of reinforcements.",
+      "4": "Looks like we held them off.\nGood work. The operation was a success.",
+      "56": "This is an emergency.",
+      "52": "Zeon remnants have entered the city.",
+      "48": "The defenders have already been wiped out.\nMany lives are at risk.",
+      "44": "There are reports of more reinforcements approaching.",
+      "40": "Stop the damage from spreading.\nDrive the Zeon remnants out of the city."
+    },
+    "game/language/lang_file_jp04_0251.xmb": {
+      "4": "Enemy force confirmed destroyed.",
+      "8": "The supplies are safe.\nDefense successful. Return to base.",
+      "24": "They got into the storage area! Defense failed.",
+      "20": "They've crossed the danger line! Respond now!",
+      "16": "The enemy is closing on our line. Intercept them!",
+      "12": "Keep them away from the depot! Wipe them out now!",
+      "36": "Enemy units are approaching the industrial district.",
+      "32": "They must be after the supplies stored at the port.",
+      "28": "Keep them out of the storage area and intercept them."
+    },
+    "game/language/lang_file_jp04_0252.xmb": {
+      "4": "Transport force wiped out! Mission failed!",
+      "20": "Transport losses are mounting! Get it together!",
+      "16": "The transports have reached their destination.\nWipe out the remaining enemies.",
+      "12": "Begin supporting the transports.",
+      "8": "What are you doing? We just lost a transport!",
+      "36": "Transport force took only light losses. Well done.",
+      "32": "You achieved the bare minimum.\nI expected better.",
+      "28": "No enemy contacts or reinforcements. Mission over."
+    }
+  }
+}

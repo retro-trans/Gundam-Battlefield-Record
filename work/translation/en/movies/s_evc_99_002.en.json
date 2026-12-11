@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_99_002.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 1070,
+      "end_ms": 4810,
+      "en": "I suppose I've been looking up at the sky every night\nhoping to see a shooting star."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 4810,
+      "end_ms": 8370,
+      "en": "It reminds me of what she said."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 8370,
+      "end_ms": 11500,
+      "en": "Erik, did you know?"
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 11500,
+      "end_ms": 17500,
+      "en": "Before humanity went into space,\npeople used to wish on shooting stars."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 17500,
+      "end_ms": 21610,
+      "en": "In one island country, they called the drops\nthat fell from the sky into the sea..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 21610,
+      "end_ms": 25200,
+      "en": "...Varuna's Tears."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 25200,
+      "end_ms": 29200,
+      "en": "When my mission takes me to Earth,\nI'll look up at the sky every night."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 29200,
+      "end_ms": 33670,
+      "en": "And I'll make a wish on Varuna's Tears."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 33670,
+      "end_ms": 38500,
+      "en": "For the war to end and for all of us\nto see each other again safely."
+    }
+  ]
+}

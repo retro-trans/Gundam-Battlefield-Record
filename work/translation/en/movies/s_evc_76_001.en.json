@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_76_001.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0161_0034",
+      "start_ms": 50,
+      "end_ms": 3920,
+      "en": "Commander!\nVaruna's Tears\nwill strike soon!",
+      "position": [
+        640,
+        318
+      ]
+    },
+    {
+      "source": "$cpt_0161_0034",
+      "start_ms": 3920,
+      "end_ms": 6100,
+      "en": "Take out the air\ndefenses, quickly!",
+      "position": [
+        640,
+        319
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

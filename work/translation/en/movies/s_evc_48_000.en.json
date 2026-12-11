@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_48_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0163_0074",
+      "start_ms": 1990,
+      "end_ms": 3860,
+      "en": "Good. Everyone's aboard."
+    },
+    {
+      "source": "$cpt_0163_0076",
+      "start_ms": 7000,
+      "end_ms": 10000,
+      "en": "Go on to space. Don't worry about us."
+    },
+    {
+      "source": "$cpt_0163_0077",
+      "start_ms": 10000,
+      "end_ms": 11900,
+      "en": "You can't mean to take them out\nwith the whole base..."
+    },
+    {
+      "source": "$cpt_0163_0078",
+      "start_ms": 11900,
+      "end_ms": 13970,
+      "en": "I won't let them follow you."
+    },
+    {
+      "source": "$cpt_0163_0079",
+      "start_ms": 14000,
+      "end_ms": 16000,
+      "en": "Go. You're our hope."
+    },
+    {
+      "source": "$cpt_0163_0080",
+      "start_ms": 18700,
+      "end_ms": 21220,
+      "en": "Damn, a large enemy force is approaching!"
+    },
+    {
+      "source": "$cpt_0163_0081",
+      "start_ms": 22000,
+      "end_ms": 24300,
+      "en": "...The Efreet? Who's in it?"
+    },
+    {
+      "source": "$cpt_0163_0082",
+      "start_ms": 24840,
+      "end_ms": 27900,
+      "en": "It's in your hands now... Erik."
+    },
+    {
+      "source": "$cpt_0163_0083",
+      "start_ms": 27900,
+      "end_ms": 29420,
+      "en": "Christo!"
+    },
+    {
+      "source": "$cpt_0163_0084",
+      "start_ms": 35420,
+      "end_ms": 37420,
+      "en": "If I take anyone with me, it'll be you!"
+    },
+    {
+      "source": "$cpt_0163_0085",
+      "start_ms": 42120,
+      "end_ms": 43350,
+      "en": "Damn! No, you don't!"
+    },
+    {
+      "source": "$cpt_0163_0086",
+      "start_ms": 43350,
+      "end_ms": 44420,
+      "en": "You're not getting away!"
+    },
+    {
+      "source": "$cpt_0163_0087",
+      "start_ms": 44420,
+      "end_ms": 45200,
+      "en": "Y-you!"
+    },
+    {
+      "source": "$cpt_0163_0088",
+      "start_ms": 45200,
+      "end_ms": 47580,
+      "en": "This is the end for you!"
+    },
+    {
+      "source": "$cpt_0163_0089",
+      "start_ms": 47580,
+      "end_ms": 48620,
+      "en": "I won't let you die!"
+    },
+    {
+      "source": "$cpt_0163_0090",
+      "start_ms": 48620,
+      "end_ms": 49380,
+      "en": "What?!"
+    },
+    {
+      "source": "$cpt_0163_0091",
+      "start_ms": 49380,
+      "end_ms": 50840,
+      "en": "Commander! Get away!"
+    },
+    {
+      "source": "$cpt_0163_0092",
+      "start_ms": 50840,
+      "end_ms": 52840,
+      "en": "Cherie! Don't! Get clear!"
+    },
+    {
+      "source": "$cpt_0163_0093",
+      "start_ms": 52840,
+      "end_ms": 57840,
+      "en": "Cherie... Did you say Cherie?!\nWait! Christo's in that suit!"
+    },
+    {
+      "source": "$cpt_0163_0094",
+      "start_ms": 57840,
+      "end_ms": 59840,
+      "en": "Christo!"
+    }
+  ],
+  "timing_review_open": [
+    "The two audio passes did not isolate the short reaction linked to $cpt_0163_0075. Several adjacent exchanges use estimated boundaries."
+  ]
+}

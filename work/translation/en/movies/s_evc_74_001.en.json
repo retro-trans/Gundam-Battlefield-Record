@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_74_001.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0157_0095",
+      "start_ms": 400,
+      "end_ms": 2420,
+      "en": "Damn! Cover our allies as they pull out!"
+    },
+    {
+      "source": "$cpt_0157_0096",
+      "start_ms": 2420,
+      "end_ms": 5240,
+      "en": "Keep our losses to a minimum!"
+    },
+    {
+      "source": "$cpt_0157_0097",
+      "start_ms": 5240,
+      "end_ms": 7580,
+      "en": "Did they really take Fritz down?"
+    },
+    {
+      "source": "$cpt_0157_0098",
+      "start_ms": 7900,
+      "end_ms": 9820,
+      "en": "That's why we can't let them\ntake anyone else."
+    },
+    {
+      "source": "$cpt_0157_0099",
+      "start_ms": 9820,
+      "end_ms": 11660,
+      "en": "For the dream we've fought for..."
+    },
+    {
+      "source": "$cpt_0157_0100",
+      "start_ms": 11660,
+      "end_ms": 14080,
+      "en": "We'll see Varuna's Tears through."
+    },
+    {
+      "source": "$cpt_0157_0101",
+      "start_ms": 14080,
+      "end_ms": 19240,
+      "en": "To win independence for Spacenoids!\nThat's what we've long fought for!"
+    },
+    {
+      "source": "$cpt_0157_0102",
+      "start_ms": 19240,
+      "end_ms": 20240,
+      "en": "...Varuna's Tears."
+    },
+    {
+      "source": "$cpt_0157_0103",
+      "start_ms": 20240,
+      "end_ms": 22520,
+      "en": "Is Earth's magnetic field\nscrambling our radio?!"
+    },
+    {
+      "source": "$cpt_0157_0104",
+      "start_ms": 22680,
+      "end_ms": 24080,
+      "en": "Our comms too? Now of all times?!"
+    },
+    {
+      "source": "$cpt_0157_0105",
+      "start_ms": 24080,
+      "end_ms": 25960,
+      "en": "It's the same for both sides."
+    },
+    {
+      "source": "$cpt_0157_0106",
+      "start_ms": 25960,
+      "end_ms": 27440,
+      "en": "Lose your nerve and you're dead!"
+    },
+    {
+      "source": "$cpt_0157_0110",
+      "start_ms": 28440,
+      "end_ms": 32370,
+      "en": "Right! Put Fritz and Tatiana\nout of your mind!"
+    }
+  ]
+}

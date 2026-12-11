@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_33_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0153_0019",
+      "start_ms": 0,
+      "end_ms": 1860,
+      "en": "Ailos, Fritz, you're both okay?"
+    },
+    {
+      "source": "$cpt_0153_0020",
+      "start_ms": 1860,
+      "end_ms": 2250,
+      "en": "Yes."
+    },
+    {
+      "source": "$cpt_0153_0021",
+      "start_ms": 2250,
+      "end_ms": 3920,
+      "en": "Barely, but we're still here."
+    },
+    {
+      "source": "$cpt_0153_0022",
+      "start_ms": 3920,
+      "end_ms": 5720,
+      "en": "Sounds like their pilots know what they're doing."
+    },
+    {
+      "source": "$cpt_0153_0023",
+      "start_ms": 5720,
+      "end_ms": 7360,
+      "en": "Their lead suit looks especially dangerous."
+    },
+    {
+      "source": "$cpt_0153_0024",
+      "start_ms": 7360,
+      "end_ms": 11820,
+      "en": "Fritz and I could barely avoid a direct hit."
+    },
+    {
+      "source": "$cpt_0153_0025",
+      "start_ms": 11820,
+      "end_ms": 16300,
+      "en": "Well then, time to see\nwhat the Efreet Nacht can do!"
+    }
+  ]
+}

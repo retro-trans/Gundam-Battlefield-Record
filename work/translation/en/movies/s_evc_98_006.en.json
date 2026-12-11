@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_006.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 180,
+      "end_ms": 1500,
+      "en": "Huh?",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 2250,
+      "end_ms": 4050,
+      "en": "Lalah!",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 4250,
+      "end_ms": 5850,
+      "en": "Amuro!",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 5950,
+      "end_ms": 7910,
+      "en": "Lalah, don't let him distract you!",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 8000,
+      "end_ms": 9960,
+      "en": "Colonel, don't!",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 10010,
+      "end_ms": 11770,
+      "en": "What?!",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 12150,
+      "end_ms": 16000,
+      "en": "If my sister Artesia hadn't been there that day...",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 18880,
+      "end_ms": 20250,
+      "en": "Damn it!",
+      "position": [
+        640,
+        500
+      ]
+    },
+    {
+      "source": "Dialogue in stock placeholder footage",
+      "start_ms": 20250,
+      "end_ms": 22500,
+      "en": "Lalah!",
+      "position": [
+        640,
+        500
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "source": "Footage label in stock placeholder",
+      "start_ms": 10,
+      "end_ms": 26060,
+      "position": [
+        640,
+        706
+      ],
+      "en": "Temporary footage for Sunrise animation"
+    }
+  ],
+  "timing_review_open": [
+    "Dialogue is from a rough stock excerpt. Some exchanges and repetition in the soundtrack need playback review."
+  ]
+}

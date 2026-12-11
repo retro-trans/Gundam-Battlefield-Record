@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_24_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0113_0089",
+      "start_ms": 100,
+      "end_ms": 3910,
+      "en": "Africa and South Asia Commands are here."
+    },
+    {
+      "source": "$cpt_0113_0090",
+      "start_ms": 3910,
+      "end_ms": 7200,
+      "en": "Whew. We've as good as won."
+    },
+    {
+      "source": "$cpt_0113_0091",
+      "start_ms": 7840,
+      "end_ms": 11050,
+      "en": "Wh-what's that shaking?"
+    },
+    {
+      "source": "$cpt_0113_0092",
+      "start_ms": 11050,
+      "end_ms": 13110,
+      "en": "Explosion confirmed in one section of Aden Base!"
+    },
+    {
+      "source": "$cpt_0113_0093",
+      "start_ms": 13110,
+      "end_ms": 16690,
+      "en": "They're trying to take us with them?\nThat's insane."
+    },
+    {
+      "source": "$cpt_0113_0094",
+      "start_ms": 16700,
+      "end_ms": 19840,
+      "en": "An HLV?! They still had one left?!"
+    },
+    {
+      "source": "$cpt_0113_0095",
+      "start_ms": 19840,
+      "end_ms": 22360,
+      "en": "All units, shoot down that HLV!"
+    },
+    {
+      "source": "$cpt_0113_0096",
+      "start_ms": 22360,
+      "end_ms": 23930,
+      "en": "This ends here!"
+    },
+    {
+      "source": "$cpt_0113_0097",
+      "start_ms": 23930,
+      "end_ms": 28060,
+      "en": "If I take anyone down with me, it'll be you!"
+    },
+    {
+      "source": "$cpt_0113_0098",
+      "start_ms": 33300,
+      "end_ms": 34980,
+      "en": "No, you don't!"
+    },
+    {
+      "source": "$cpt_0113_0099",
+      "start_ms": 34980,
+      "end_ms": 36600,
+      "en": "You're not getting away!"
+    },
+    {
+      "source": "$cpt_0113_0100",
+      "start_ms": 36600,
+      "end_ms": 37810,
+      "en": "Y-you!"
+    },
+    {
+      "source": "$cpt_0113_0101",
+      "start_ms": 37810,
+      "end_ms": 39760,
+      "en": "This is the end for you!"
+    },
+    {
+      "source": "$cpt_0113_0102",
+      "start_ms": 39760,
+      "end_ms": 40800,
+      "en": "I won't let you die!"
+    },
+    {
+      "source": "$cpt_0113_0103",
+      "start_ms": 40800,
+      "end_ms": 42000,
+      "en": "What?!"
+    },
+    {
+      "source": "$cpt_0113_0104",
+      "start_ms": 43730,
+      "end_ms": 45240,
+      "en": "Captain! Get out of there!"
+    },
+    {
+      "source": "$cpt_0113_0105",
+      "start_ms": 45240,
+      "end_ms": 47430,
+      "en": "Cherie! No! Get away!"
+    },
+    {
+      "source": "$cpt_0113_0106",
+      "start_ms": 47430,
+      "end_ms": 51100,
+      "en": "I promised I'd watch your back..."
+    },
+    {
+      "source": "$cpt_0113_0107",
+      "start_ms": 59000,
+      "end_ms": 60650,
+      "en": "Cherie..."
+    },
+    {
+      "source": "$cpt_0113_0107",
+      "start_ms": 60880,
+      "end_ms": 62900,
+      "en": "Why did you..."
+    }
+  ]
+}

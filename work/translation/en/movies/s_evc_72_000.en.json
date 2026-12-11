@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_72_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 10,
+      "end_ms": 4370,
+      "source": "$cpt_0102_0077",
+      "en": "That strange suit is one thing,\nbut this whole bunch fights like a unit."
+    },
+    {
+      "start_ms": 4370,
+      "end_ms": 6140,
+      "source": "$cpt_0102_0078",
+      "en": "These enemies are different..."
+    },
+    {
+      "start_ms": 6140,
+      "end_ms": 8760,
+      "source": "$cpt_0102_0079",
+      "en": "They know what they're doing.\nThis'll be tough."
+    },
+    {
+      "start_ms": 8760,
+      "end_ms": 10920,
+      "source": "$cpt_0102_0080",
+      "en": "But we have three suits, too."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0357.xmb": {
+      "4": "Practice until the timer\nat the top center runs out.",
+      "8": "Hold L1 and press D-pad Left\nfor Allied Fire.",
+      "12": "Your allies fire together at your locked target.",
+      "16": "Hold L1 and press D-pad Down\nfor Allied Hold.",
+      "20": "Allies crouch and hold their positions.\nUse Allied Fire to release them from the hold.",
+      "24": "Give different orders to wingmates and allies\nto assign different roles.",
+      "28": "Order your wingmates to Charge, then use\nAllied Fire to cover them.",
+      "32": "All Forces commands give the same order\nto allies and wingmates at once.",
+      "36": "You'll learn new orders as you progress.\nTry combining them in battle.",
+      "40": "Time's up.\nThat concludes training. Well done.",
+      "44": "You'll use D-pad Down and D-pad Left\nin the next exercise.",
+      "48": "V Formation places your wingmates ahead of you.\nYou form a reverse triangle with you at the back.",
+      "52": "Hold L1 and press D-pad Right\nto order V Formation.",
+      "56": "A Formation puts wingmates behind you.\nTogether you form a triangle with you at the front.",
+      "60": "Use the dedicated Allied Commands\nto give those units orders.",
+      "64": "In some missions you can also give orders\nto allied units outside your squad.",
+      "68": "Squad Training 3 - Allied Commands",
+      "72": "Time's up.\nThat concludes palette switching.",
+      "76": "Let's begin the exercise.",
+      "80": "They take fewer specific orders than wingmates,\nbut they can still help in a fight.",
+      "84": "Let's begin the exercise.\nTry switching palettes with the guard button (L1).",
+      "88": "Practice until the timer\nat the top center runs out.",
+      "92": "Use the guard button (L1) to switch palettes.\nYou can pick from eight orders.",
+      "96": "Customize your normal and guarding palettes\nto make more orders available.",
+      "100": "Squad Training 2 - Switching Palettes",
+      "104": "You have more than four orders\nto give your wingmates.",
+      "108": "Your wingmates will fight while you pilot your suit.",
+      "112": "Time's up.\nThat concludes wingmate command basics.",
+      "116": "Hold the guard button (L1)\nto switch to the other command palette.",
+      "120": "Hold L1 and press D-pad Up\nto order A Formation.",
+      "124": "If giving orders mid-fight is difficult,\ntry the Attack command.",
+      "128": "Press D-pad Right for Attack.\nWingmates choose how to fight on their own.",
+      "148": "Press D-pad Up for Charge.\nWingmates close in on your locked target.",
+      "152": "Practice until the timer\nat the top center runs out.",
+      "156": "Press D-pad Down for Resupply.\nWingmates go to a supply point and resupply.",
+      "160": "Press D-pad Left for Volley.\nWingmates fire at your locked target."
+    }
+  }
+}

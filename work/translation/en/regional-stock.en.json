@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_us00.xmb": {
+      "980": {
+        "key": "43665d7c",
+        "source": "GM CANON RCS",
+        "en": "GM Cannon (RW)"
+      },
+      "984": {
+        "key": "43665d7d",
+        "source": "GM CANON",
+        "en": "GM Cannon"
+      },
+      "1288": {
+        "key": "5d4d4f18",
+        "source": "GM CANON2",
+        "en": "GM Cannon II"
+      },
+      "2000": {
+        "key": "9bd268e3",
+        "source": "GMCOMMAND(SPACE)",
+        "en": "GM Command Space Type"
+      },
+      "2016": {
+        "key": "9c3472f8",
+        "source": "Let'sGotoGame",
+        "en": "Good luck, everyone!"
+      },
+      "2020": {
+        "key": "9c3472f9",
+        "source": "HowAreYou?",
+        "en": "I'm about to go down!"
+      },
+      "2024": {
+        "key": "9c3472fa",
+        "source": "OraOra",
+        "en": "I'm out of ammo!"
+      },
+      "2028": {
+        "key": "9c3472fb",
+        "source": "Fine",
+        "en": "I'm going to resupply."
+      },
+      "2032": {
+        "key": "9c3472fc",
+        "source": "Hello",
+        "en": "I'm charging in!"
+      },
+      "2036": {
+        "key": "9c3472fd",
+        "source": "Yes",
+        "en": "Open fire!"
+      },
+      "2040": {
+        "key": "9c3472fe",
+        "source": "GoodBye",
+        "en": "We're holding this position!"
+      },
+      "2044": {
+        "key": "9c3472ff",
+        "source": "No",
+        "en": "It's up to you now!"
+      },
+      "2088": {
+        "key": "9f6cc6c1",
+        "source": "GM COMMAND",
+        "en": "GM Command"
+      },
+      "2236": {
+        "key": "b1a197dc",
+        "source": "analogpad",
+        "en": "Analog Stick"
+      },
+      "2384": {
+        "key": "c515bd2c",
+        "source": "GM(FS)",
+        "en": "Gold GM"
+      },
+      "2392": {
+        "key": "c515bd2f",
+        "source": "GM(DESERT)",
+        "en": "GM Desert Type"
+      },
+      "2556": {
+        "key": "cc483ba3",
+        "source": "AQUA GM",
+        "en": "Aqua GM"
+      },
+      "2956": {
+        "key": "f1140f41",
+        "source": "GM",
+        "en": "GM Cold Districts Type"
+      },
+      "2960": {
+        "key": "f143f710",
+        "source": "GM STRIKER",
+        "en": "GM Striker"
+      }
+    },
+    "game/language/lang_file_kr03.xmb": {
+      "216": {
+        "key": "100e3de3",
+        "source": "DAMAGE RATE",
+        "en": "Adjust the percentage of damage dealt."
+      },
+      "384": {
+        "key": "27334b8b",
+        "source": "TIME LIMIT",
+        "en": "Set the match time limit"
+      },
+      "700": {
+        "key": "4be1724f",
+        "source": "MAGAZINE INFINITY",
+        "en": "Turn this on to stop shots from consuming ammo."
+      },
+      "2264": {
+        "key": "ce142169",
+        "source": "GAME MODE",
+        "en": "Select the match format"
+      }
+    },
+    "game/language/lang_file_us03.xmb": {
+      "216": {
+        "key": "100e3de3",
+        "source": "DAMAGE RATE",
+        "en": "Adjust the percentage of damage dealt."
+      },
+      "384": {
+        "key": "27334b8b",
+        "source": "TIME LIMIT",
+        "en": "Set the match time limit"
+      },
+      "700": {
+        "key": "4be1724f",
+        "source": "MAGAZINE INFINITY",
+        "en": "Turn this on to stop shots from consuming ammo."
+      },
+      "2264": {
+        "key": "ce142169",
+        "source": "GAME MODE",
+        "en": "Select the match format"
+      }
+    }
+  }
+}

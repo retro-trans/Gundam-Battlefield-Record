@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_99_003.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 200,
+      "end_ms": 4340,
+      "en": "September 1, Universal Century 0081."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 4340,
+      "end_ms": 7150,
+      "en": "We've learned how desperate things are on the Moon."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 7150,
+      "end_ms": 11690,
+      "en": "The unit was wiped out. There's nothing left\nthat could be called a fighting force."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 11690,
+      "end_ms": 17410,
+      "en": "We can no longer fire a projectile from the Moon.\nThat was the heart of the operation."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 17410,
+      "end_ms": 23500,
+      "en": "We have one small hope. The Federation still doesn't\nknow the full scope of Operation Varuna's Tears."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 23500,
+      "end_ms": 29740,
+      "en": "But the program to fire the mass driver\nwas lost with the lunar unit."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 29740,
+      "end_ms": 35220,
+      "en": "All I've got left is the program to fire a shot\nat Augusta Base."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 35220,
+      "end_ms": 37820,
+      "en": "Even if we make it to the Moon,\nwe'll attack Augusta Base..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 37820,
+      "end_ms": 41940,
+      "en": "...and the operation will end there."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 41940,
+      "end_ms": 46900,
+      "en": "We can't fire a second shot at other Federation bases\nor at cities on Earth."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 46900,
+      "end_ms": 51340,
+      "en": "Negotiating with the Federation is a distant dream now."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 51340,
+      "end_ms": 56000,
+      "en": "Varuna's Tears has lost its original purpose."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 56000,
+      "end_ms": 61140,
+      "en": "Even so, my men told me they wanted to go to the Moon."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 61140,
+      "end_ms": 64320,
+      "en": "For those who gave their lives..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 64320,
+      "end_ms": 67380,
+      "en": "...and for our people still carrying on the resistance..."
+    },
+    {
+      "source": "Narration from original soundtrack",
+      "start_ms": 67380,
+      "end_ms": 69500,
+      "en": "...we're going to the Moon."
+    }
+  ]
+}

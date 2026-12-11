@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_44.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0167_0100",
+      "start_ms": 180,
+      "end_ms": 4390,
+      "en": "Since Odessa, I knew\nit would come to this.",
+      "position": [
+        211,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0101",
+      "start_ms": 4390,
+      "end_ms": 6760,
+      "en": "This fight is pointless!",
+      "position": [
+        1064,
+        648
+      ]
+    },
+    {
+      "source": "$cpt_0167_0103",
+      "start_ms": 6760,
+      "end_ms": 8820,
+      "en": "Don't make any more\npeople suffer!",
+      "position": [
+        1064,
+        648
+      ]
+    },
+    {
+      "source": "$cpt_0167_0104",
+      "start_ms": 8820,
+      "end_ms": 10660,
+      "en": "The war's over!",
+      "position": [
+        1064,
+        648
+      ]
+    },
+    {
+      "source": "$cpt_0167_0105",
+      "start_ms": 10660,
+      "end_ms": 13160,
+      "en": "You think that alone\nsets people free?!",
+      "position": [
+        210,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0106",
+      "start_ms": 13160,
+      "end_ms": 17220,
+      "en": "The winners can't know\nhow defeat feels.",
+      "position": [
+        210,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0107",
+      "start_ms": 17220,
+      "end_ms": 19140,
+      "en": "I know what it means\nto lose people.",
+      "position": [
+        1064,
+        648
+      ]
+    },
+    {
+      "source": "$cpt_0167_0108",
+      "start_ms": 19140,
+      "end_ms": 20860,
+      "en": "That's enough for me.",
+      "position": [
+        210,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0109",
+      "start_ms": 20860,
+      "end_ms": 22200,
+      "en": "What's your name?",
+      "position": [
+        210,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0110",
+      "start_ms": 22200,
+      "end_ms": 23800,
+      "en": "Hugues Courand.",
+      "position": [
+        1064,
+        648
+      ]
+    },
+    {
+      "source": "$cpt_0167_0111",
+      "start_ms": 23800,
+      "end_ms": 25900,
+      "en": "This won't take long,\nbut remember the name.",
+      "position": [
+        211,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0111",
+      "start_ms": 25900,
+      "end_ms": 27580,
+      "en": "Erik Blanke!",
+      "position": [
+        211,
+        649
+      ]
+    },
+    {
+      "source": "$cpt_0167_0112",
+      "start_ms": 27580,
+      "end_ms": 29690,
+      "en": "Let's begin!",
+      "position": [
+        211,
+        649
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

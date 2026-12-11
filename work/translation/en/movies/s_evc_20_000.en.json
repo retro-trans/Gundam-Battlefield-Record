@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_20_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0111_0000",
+      "start_ms": 100,
+      "end_ms": 1930,
+      "en": "Reinforcements? What unit?"
+    },
+    {
+      "source": "$cpt_0111_0001",
+      "start_ms": 1930,
+      "end_ms": 5850,
+      "en": "The ghost hunters we've heard about?\nThat's a relief!"
+    },
+    {
+      "source": "$cpt_0111_0002",
+      "start_ms": 5850,
+      "end_ms": 11100,
+      "en": "Well, that's a warm welcome.\nI'm starting to get nervous about launching."
+    },
+    {
+      "source": "$cpt_0111_0003",
+      "start_ms": 11100,
+      "end_ms": 12900,
+      "en": "We're completely surrounded."
+    },
+    {
+      "source": "$cpt_0111_0004",
+      "start_ms": 12900,
+      "end_ms": 14640,
+      "en": "We still have to go."
+    },
+    {
+      "source": "$cpt_0111_0004",
+      "start_ms": 14640,
+      "end_ms": 17140,
+      "en": "Chief Mechanic Bob Rock! Are we ready yet?"
+    },
+    {
+      "source": "$cpt_0111_0005",
+      "start_ms": 17750,
+      "end_ms": 21500,
+      "en": "The war's starting all over again..."
+    }
+  ]
+}

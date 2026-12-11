@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_01_000.pam",
+  "status": "reviewed film dialogue, selected timing estimates pending playback",
+  "segments": [
+    {
+      "source": "$cpt_0100_0000",
+      "start_ms": 10500,
+      "end_ms": 14700,
+      "en": "901st Mobile Suit Company.\nWe're at the objective."
+    },
+    {
+      "source": "$cpt_0100_0001",
+      "start_ms": 14700,
+      "end_ms": 19770,
+      "en": "Command copies. Hold that position\nuntil the operation starts."
+    },
+    {
+      "source": "$cpt_0100_0002",
+      "start_ms": 19770,
+      "end_ms": 22280,
+      "en": "Keep a close watch on your surroundings.",
+      "position": [
+        640,
+        115
+      ]
+    },
+    {
+      "source": "$cpt_0100_0003",
+      "start_ms": 22280,
+      "end_ms": 23630,
+      "en": "Roger.",
+      "position": [
+        640,
+        115
+      ]
+    },
+    {
+      "source": "$cpt_0100_0004",
+      "start_ms": 23630,
+      "end_ms": 28830,
+      "en": "831st Mobile Suit Company.\nWe're about 120 seconds out.",
+      "position": [
+        640,
+        115
+      ]
+    },
+    {
+      "start_ms": 30010,
+      "end_ms": 34200,
+      "source": "$cpt_0100_0005",
+      "en": "Good. Stay alert and swing around\nthe Zeon remnants' flank."
+    },
+    {
+      "start_ms": 34750,
+      "end_ms": 39500,
+      "source": "$cpt_0100_0006",
+      "en": "Ha! The main force finally showed up.\nI'm getting hungry!"
+    },
+    {
+      "start_ms": 39550,
+      "end_ms": 41990,
+      "source": "$cpt_0100_0007",
+      "en": "Lieutenant Carter, cut the chatter!"
+    },
+    {
+      "start_ms": 42000,
+      "end_ms": 45000,
+      "source": "$cpt_0100_0008",
+      "en": "Tell our illustrious main force.\nThey're the ones who showed up late."
+    },
+    {
+      "start_ms": 45100,
+      "end_ms": 48950,
+      "source": "$cpt_0100_0009",
+      "en": "Here comes another morning..."
+    },
+    {
+      "start_ms": 49800,
+      "end_ms": 52500,
+      "source": "$cpt_0100_0010",
+      "en": "Captain Courand, silence the lieutenant."
+    },
+    {
+      "start_ms": 53700,
+      "end_ms": 56250,
+      "source": "$cpt_0100_0011",
+      "en": "...Two, keep the chatter down."
+    },
+    {
+      "start_ms": 56380,
+      "end_ms": 57780,
+      "source": "$cpt_0100_0012",
+      "en": "Yeah, yeah."
+    },
+    {
+      "start_ms": 57800,
+      "end_ms": 62700,
+      "source": "$cpt_0100_0013",
+      "en": "Command to all units.\nThe encirclement is about 90 percent complete."
+    },
+    {
+      "start_ms": 62900,
+      "end_ms": 66900,
+      "source": "$cpt_0100_0014",
+      "en": "Operation Desert Wind begins at 2100 hours."
+    },
+    {
+      "start_ms": 67000,
+      "end_ms": 74150,
+      "source": "$cpt_0100_0015",
+      "en": "We'll finish off the Zeon remnants hiding\nin Africa and put an end to this war."
+    },
+    {
+      "start_ms": 74200,
+      "end_ms": 78900,
+      "source": "$cpt_0100_0016",
+      "en": "Funny. They say the war\nended a whole year ago."
+    },
+    {
+      "source": "film radio call near 82 seconds",
+      "start_ms": 82000,
+      "end_ms": 83300,
+      "en": "Attack!"
+    },
+    {
+      "start_ms": 87450,
+      "end_ms": 89900,
+      "source": "$cpt_0100_0017",
+      "en": "Damn it, what idiot opened fire?!"
+    },
+    {
+      "start_ms": 90100,
+      "end_ms": 93500,
+      "source": "$cpt_0100_0018",
+      "en": "What? It's not time for the operation yet!\nAaaah!"
+    },
+    {
+      "source": "$cpt_0100_0019",
+      "start_ms": 94500,
+      "end_ms": 97000,
+      "en": "Wait! That fire isn't ours!"
+    },
+    {
+      "start_ms": 99550,
+      "end_ms": 101620,
+      "source": "$cpt_0100_0021",
+      "en": "Major! What's the situation?"
+    },
+    {
+      "start_ms": 101700,
+      "end_ms": 104200,
+      "source": "$cpt_0100_0022",
+      "en": "I'm checking now. Give me a moment."
+    },
+    {
+      "start_ms": 104210,
+      "end_ms": 106770,
+      "source": "$cpt_0100_0023",
+      "en": "Two, Three, we're returning fire."
+    },
+    {
+      "start_ms": 106800,
+      "end_ms": 108300,
+      "source": "$cpt_0100_0024",
+      "en": "Copy that."
+    }
+  ],
+  "cards": [
+    {
+      "source": "location card, left",
+      "start_ms": 4600,
+      "end_ms": 8450,
+      "position": [
+        365,
+        670
+      ],
+      "en": "U.C. 0081"
+    },
+    {
+      "source": "location card, right",
+      "start_ms": 4600,
+      "end_ms": 8450,
+      "position": [
+        906,
+        670
+      ],
+      "en": "North Africa"
+    },
+    {
+      "source": "date card, left",
+      "start_ms": 22200,
+      "end_ms": 24950,
+      "position": [
+        421,
+        670
+      ],
+      "en": "June 1   0530"
+    },
+    {
+      "source": "date card, right",
+      "start_ms": 22200,
+      "end_ms": 24950,
+      "position": [
+        928,
+        670
+      ],
+      "en": "Rocky Desert"
+    }
+  ],
+  "timing_review_open": [
+    "The first 901st Company call begins at an estimated 10.5 seconds.",
+    "The brief call at 82 seconds matches two audio passes. Its speaker remains uncertain.",
+    "The audio passes did not resolve CAP line $cpt_0100_0020 in the gap before the major speaks."
+  ]
+}

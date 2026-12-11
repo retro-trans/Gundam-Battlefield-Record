@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_05.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0152_0000",
+      "start_ms": 40,
+      "end_ms": 1140,
+      "en": "Starting the diversion."
+    },
+    {
+      "source": "$cpt_0152_0001",
+      "start_ms": 1140,
+      "end_ms": 3220,
+      "en": "Let's raise some hell."
+    },
+    {
+      "source": "$cpt_0152_0002",
+      "start_ms": 3220,
+      "end_ms": 5010,
+      "en": "Both of you, stay sharp."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp03.xmb": {
+      "124": "Squad Commands\nPractice issuing orders to your unit.\nUse commands to direct wingmates\nand allied forces.",
+      "132": "Shooting Basics\nTrain with ranged weapons.\nPractice aiming, locking on,\nand replenishing ammunition.",
+      "136": "Advanced Shooting\nLearn how different ranged weapons work\nand when to use them. Practice charge\nattacks that deal heavy damage.",
+      "140": "Movement Training\nPractice moving your mobile suit.\nLearn to walk, run, jump,\nand use your boost.",
+      "144": "Defense Training\nPractice shields and evasive maneuvers.\nLearn to repel melee attacks and crouch\nto evade and recover AP.",
+      "148": "Customization\nLearn how customizing your mobile suit\nchanges its performance.",
+      "152": "Long-Range Shooting\nPractice sniping at distant targets.\nLearn how radar coverage relates\nto your lock-on range.",
+      "156": "Melee Training\nTrain with melee weapons.\nLearn melee techniques, including\nhow to use charged attacks."
+    }
+  }
+}

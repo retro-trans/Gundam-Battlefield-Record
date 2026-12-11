@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_46_000.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0161_0126",
+      "start_ms": 2800,
+      "end_ms": 5320,
+      "en": "Thirty seconds until the projectile hits."
+    },
+    {
+      "source": "$cpt_0161_0128",
+      "start_ms": 9400,
+      "end_ms": 12980,
+      "en": "We're out of time!"
+    },
+    {
+      "source": "Original radio countdown",
+      "start_ms": 13000,
+      "end_ms": 14710,
+      "en": "Twenty seconds."
+    },
+    {
+      "source": "$cpt_0161_0129",
+      "start_ms": 14730,
+      "end_ms": 16400,
+      "en": "Eighteen."
+    },
+    {
+      "source": "$cpt_0161_0130",
+      "start_ms": 16400,
+      "end_ms": 17360,
+      "en": "Seventeen."
+    },
+    {
+      "source": "$cpt_0161_0131",
+      "start_ms": 17360,
+      "end_ms": 18380,
+      "en": "Sixteen."
+    },
+    {
+      "source": "$cpt_0161_0132",
+      "start_ms": 18380,
+      "end_ms": 19360,
+      "en": "Fifteen."
+    },
+    {
+      "source": "$cpt_0161_0133",
+      "start_ms": 19360,
+      "end_ms": 20360,
+      "en": "Fourteen."
+    },
+    {
+      "source": "$cpt_0161_0134",
+      "start_ms": 20360,
+      "end_ms": 21360,
+      "en": "Thirteen."
+    },
+    {
+      "source": "$cpt_0161_0135",
+      "start_ms": 21360,
+      "end_ms": 22360,
+      "en": "Twelve."
+    },
+    {
+      "source": "$cpt_0161_0136",
+      "start_ms": 22360,
+      "end_ms": 23380,
+      "en": "Eleven."
+    },
+    {
+      "source": "$cpt_0161_0137",
+      "start_ms": 23380,
+      "end_ms": 24560,
+      "en": "Ten seconds."
+    },
+    {
+      "source": "Original radio countdown",
+      "start_ms": 24560,
+      "end_ms": 25180,
+      "en": "Nine."
+    },
+    {
+      "source": "$cpt_0161_0138",
+      "start_ms": 25180,
+      "end_ms": 26240,
+      "en": "Eight."
+    },
+    {
+      "source": "$cpt_0161_0139",
+      "start_ms": 26240,
+      "end_ms": 27200,
+      "en": "Seven."
+    },
+    {
+      "source": "$cpt_0161_0140",
+      "start_ms": 27200,
+      "end_ms": 28240,
+      "en": "Six."
+    },
+    {
+      "source": "$cpt_0161_0141",
+      "start_ms": 28240,
+      "end_ms": 29200,
+      "en": "Five."
+    },
+    {
+      "source": "$cpt_0161_0142",
+      "start_ms": 29200,
+      "end_ms": 30200,
+      "en": "Four."
+    },
+    {
+      "source": "$cpt_0161_0143",
+      "start_ms": 30200,
+      "end_ms": 31300,
+      "en": "Three."
+    },
+    {
+      "source": "$cpt_0161_0144",
+      "start_ms": 31300,
+      "end_ms": 32240,
+      "en": "Two."
+    },
+    {
+      "source": "$cpt_0161_0145",
+      "start_ms": 32240,
+      "end_ms": 33420,
+      "en": "One."
+    },
+    {
+      "source": "Original cinematics dialogue",
+      "start_ms": 47000,
+      "end_ms": 49660,
+      "en": "Nothing's happening."
+    },
+    {
+      "source": "$cpt_0161_0146",
+      "start_ms": 49660,
+      "end_ms": 50860,
+      "en": "It can't be..."
+    },
+    {
+      "source": "$cpt_0161_0147",
+      "start_ms": 50860,
+      "end_ms": 52730,
+      "en": "Why isn't it coming down?!"
+    },
+    {
+      "source": "$cpt_0161_0148",
+      "start_ms": 52730,
+      "end_ms": 55110,
+      "en": "Did something happen to our forces on the Moon?"
+    },
+    {
+      "source": "$cpt_0161_0149",
+      "start_ms": 55110,
+      "end_ms": 57510,
+      "en": "No... This can't be happening..."
+    },
+    {
+      "source": "$cpt_0161_0150",
+      "start_ms": 57510,
+      "end_ms": 61430,
+      "en": "People are still fighting for this..."
+    },
+    {
+      "source": "$cpt_0161_0151",
+      "start_ms": 61430,
+      "end_ms": 63480,
+      "en": "What did Colonel Eichmann die for?"
+    },
+    {
+      "source": "$cpt_0161_0152",
+      "start_ms": 63480,
+      "end_ms": 66620,
+      "en": "And she still hasn't come back."
+    },
+    {
+      "source": "$cpt_0161_0153",
+      "start_ms": 66620,
+      "end_ms": 70190,
+      "en": "Something could be keeping her away, or..."
+    },
+    {
+      "source": "$cpt_0161_0154",
+      "start_ms": 70190,
+      "end_ms": 74680,
+      "en": "She'd never betray us!"
+    },
+    {
+      "source": "$cpt_0161_0155",
+      "start_ms": 74680,
+      "end_ms": 80030,
+      "en": "Estelle. At least fire the retreat signal."
+    },
+    {
+      "source": "Original radio acknowledgment",
+      "start_ms": 80030,
+      "end_ms": 81280,
+      "en": "Roger."
+    }
+  ]
+}

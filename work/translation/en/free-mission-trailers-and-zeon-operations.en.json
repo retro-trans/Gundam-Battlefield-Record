@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0292.xmb": {
+      "96": "Your objective is to destroy",
+      "92": "the four Samson Trailers waiting in the area.",
+      "104": "The enemy stole parts for our new mobile suit",
+      "100": "and divided the cargo among the four trailers.",
+      "80": "Those parts are classified at the highest level.",
+      "76": "We can't let them get away with them.",
+      "88": "Destroy every Samson Trailer.",
+      "20": "All Samson Trailers are confirmed destroyed.",
+      "16": "Mission complete. Thank you for your efforts.",
+      "12": "The targets have left the combat zone.",
+      "8": "We can't carry on with the mission.",
+      "4": "The operation has failed."
+    },
+    "game/language/lang_file_jp04_0342.xmb": {
+      "96": "Your objective is to destroy",
+      "92": "the four Samson Trailers waiting in the area.",
+      "104": "The enemy stole parts for our new mobile suit",
+      "100": "and divided the cargo among the four trailers.",
+      "80": "Those parts are classified at the highest level.",
+      "76": "We can't let them get away with them.",
+      "88": "Destroy every Samson Trailer.",
+      "20": "All Samson Trailers are confirmed destroyed.",
+      "16": "Mission complete. Thank you for your efforts.",
+      "12": "The targets have left the combat zone.",
+      "8": "We can't carry on with the mission.",
+      "4": "The operation has failed."
+    },
+    "game/language/lang_file_jp04_0293.xmb": {
+      "24": "The enemy has breached the supply yard.",
+      "28": "I'm afraid the mission has failed. All units, withdraw.",
+      "76": "Get to the southeast side of the base now!",
+      "32": "The enemy has entered the defense zone.",
+      "4": "I'm afraid the mission has failed.",
+      "20": "The supply yard is in danger! Get to the southeast now!",
+      "8": "The enemy force has been wiped out.",
+      "12": "There's no sign of reinforcements.",
+      "16": "Mission complete. Victory is ours."
+    },
+    "game/language/lang_file_jp04_0343.xmb": {
+      "24": "The enemy has breached the supply yard.",
+      "28": "I'm afraid the mission has failed. All units, withdraw.",
+      "76": "Get to the southeast side of the base now!",
+      "32": "The enemy has entered the defense zone.",
+      "4": "I'm afraid the mission has failed.",
+      "20": "The supply yard is in danger! Get to the southeast now!",
+      "8": "The enemy force has been wiped out.",
+      "12": "There's no sign of reinforcements.",
+      "16": "Mission complete. Victory is ours."
+    },
+    "game/language/lang_file_jp04_0294.xmb": {
+      "24": "All enemy forces are confirmed down.",
+      "4": "It looks like all enemy contacts have disappeared.",
+      "8": "Thank you for your efforts.",
+      "104": "The main enemy force pulls out in 30 seconds! Hurry!",
+      "100": "You've run out of time.",
+      "88": "Looks like the main enemy force has left the combat zone.",
+      "84": "The operation has failed. Return to base.",
+      "92": "One minute left. Take out the enemy now!",
+      "20": "Their main force is an elite unit. Engage with caution.",
+      "96": "Two minutes left. Hurry!"
+    },
+    "game/language/lang_file_jp04_0344.xmb": {
+      "24": "All enemy forces are confirmed down.",
+      "4": "It looks like all enemy contacts have disappeared.",
+      "8": "Thank you for your efforts.",
+      "104": "The main enemy force pulls out in 30 seconds! Hurry!",
+      "100": "You've run out of time.",
+      "88": "Looks like the main enemy force has left the combat zone.",
+      "84": "The operation has failed. Return to base.",
+      "92": "One minute left. Take out the enemy now!",
+      "20": "Their main force is an elite unit. Engage with caution.",
+      "96": "Two minutes left. Hurry!"
+    },
+    "game/language/lang_file_jp04_0300.xmb": {
+      "44": "This operation is vital.\nIt lays the groundwork for a major counteroffensive.",
+      "40": "Move into the city and draw in the Federation troops.\nWe'll take them out one unit at a time.",
+      "36": "Act as a decoy and draw them in for the entire operation.\nCrush as many of them as you can.",
+      "32": "If we succeed, the Federation will have no choice\nbut to commit a large force to this area.",
+      "28": "It's a dangerous mission, but I believe you can pull it off.",
+      "8": "You took out more than we'd expected.",
+      "4": "Withdraw from the combat zone and watch for pursuit.",
+      "24": "One minute left. You're almost there.",
+      "20": "We've reached the end of the operation.",
+      "16": "Until the operation ends,\ntake out as many enemies as you can.",
+      "12": "Three minutes left. Hang in there."
+    },
+    "game/language/lang_file_jp04_0301.xmb": {
+      "12": "The Federation is stockpiling supplies\nin the industrial zone next to its base.",
+      "8": "Your objective is to destroy those supplies.",
+      "4": "Approach the industrial zone from underwater and hit all the supplies at once."
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_75_001.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0161_0029",
+      "start_ms": 160,
+      "end_ms": 2670,
+      "en": "Damn hyenas!\nSecond Unit,\nhold them off!",
+      "position": [
+        178,
+        396
+      ]
+    },
+    {
+      "source": "$cpt_0161_0030",
+      "start_ms": 2670,
+      "end_ms": 6280,
+      "en": "Invisible Knights,\ntake out the air\ndefenses first!",
+      "position": [
+        178,
+        396
+      ]
+    },
+    {
+      "source": "$cpt_0161_0031",
+      "start_ms": 6460,
+      "end_ms": 8530,
+      "en": "Colonel, who's going\nto deal with them...?",
+      "position": [
+        1080,
+        650
+      ]
+    },
+    {
+      "source": "$cpt_0161_0032",
+      "start_ms": 8610,
+      "end_ms": 11180,
+      "en": "Major Blanke,\nthey're Zeon soldiers.",
+      "position": [
+        178,
+        396
+      ]
+    },
+    {
+      "source": "$cpt_0161_0033",
+      "start_ms": 11180,
+      "end_ms": 13950,
+      "en": "They know what this\ncause may cost them.",
+      "position": [
+        178,
+        396
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

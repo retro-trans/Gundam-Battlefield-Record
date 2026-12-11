@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0307.xmb": {
+      "32": "We've been searching the mountains for some time.\nWe've now pinpointed the Federation radar sites.",
+      "36": "The sites have heavy air defenses.\nWe can't bomb them from above.",
+      "40": "It's dangerous, but you'll have to lead a mobile suit assault from the ground.",
+      "44": "Go in through the lightly guarded foothills\nand make for the radar sites at the summit.",
+      "8": "All targets confirmed gone!",
+      "12": "The operation was a success. Return to base.",
+      "4": "Only a few radar sites left! Destroy them all!",
+      "28": "Over fifty percent destroyed. Keep it up.",
+      "24": "Radar site confirmed destroyed! Take out the rest.",
+      "16": "Your targets are the radar sites at the summit.",
+      "20": "Head for the summit and watch for fire from above."
+    },
+    "game/language/lang_file_jp04_0308.xmb": {
+      "72": "Time's up.\nLeave the combat zone and watch for enemy fire.",
+      "68": "Time to move. Head to the next point.",
+      "40": "Time to move. Head to the next point.",
+      "32": "Time to move. Head to the next point.",
+      "28": "Time to move. Head to the next point.",
+      "48": "You're at the final diversion point.",
+      "44": "Until the operation ends,\nshoot down as many enemies as you can.",
+      "36": "You're at the diversion point. Resume combat.",
+      "24": "You're at the diversion point. Resume combat.",
+      "64": "If you don't reach the next point in time,\nthe operation can't go on. Watch the clock.",
+      "60": "You're at the diversion point.\nKeep fighting until it's time to move.",
+      "56": "The diversion is underway.",
+      "52": "Move to the diversion point.",
+      "4": "The Federation is closing a ring around our base.",
+      "8": "We're launching a diversion to keep them from sealing it.",
+      "12": "Move through the combat zone.\nHit them and pull back repeatedly to keep them off balance.",
+      "16": "There are four diversion points.",
+      "20": "Move from point to point at regular intervals. Keep them off balance."
+    },
+    "game/language/lang_file_jp04_0309.xmb": {
+      "28": "Enemy off radar. Looks like the Federation is pulling out.",
+      "20": "The operation was a success. Good work.",
+      "24": "The enemy has reached the heart of the base.\nThe defense has failed. Withdraw immediately.",
+      "12": "Begin the defense operation.",
+      "16": "Keep the enemy out of the heart of the base\nand wipe them out.",
+      "8": "They've crossed the danger line. Take them out now.",
+      "4": "The enemy is closing in on the heart of the base.\nMove to intercept.",
+      "32": "The jungle base sent an urgent call for help.",
+      "48": "The Federation hit them first,\nand the garrison has already been nearly wiped out.",
+      "44": "The base is about to fall. Get there and help them now.",
+      "40": "Do not let the enemy reach the heart of the base.",
+      "36": "Intercept them and keep them out."
+    },
+    "game/language/lang_file_jp04_0310.xmb": {
+      "92": "We hid the captured supplies underwater to fool the Federation.",
+      "88": "A lot of our comrades died to take those supplies.",
+      "84": "We owe it to them to recover every container we can.",
+      "80": "But intelligence puts a large Federation force\nin these waters.",
+      "96": "Carry out the operation quickly.",
+      "76": "We recovered all the supplies.\nPull out before enemy reinforcements arrive.",
+      "56": "It's too dangerous to stay here any longer.\nWithdraw.",
+      "48": "It's too dangerous to stay here any longer.\nWithdraw.",
+      "52": "We couldn't recover the supplies,\nbut we can't lose the whole unit.",
+      "44": "We recovered enough supplies.\nLet's get out of here before we take losses.",
+      "72": "We've picked up another enemy mobile suit force!\nThey'll be here in a few minutes!",
+      "68": "They've sent a large force. Hurry and recover the supplies!",
+      "64": "A large enemy force is almost here!\nWe don't stand a chance if they engage us!",
+      "60": "Get the supplies and pull out before the enemy arrives!",
+      "16": "Radar contacts! Enemy reinforcements!",
+      "36": "Those are Z'Goks... Are they ours?",
+      "40": "No! The IFF is different!\nLooks like the Federation captured those units.",
+      "12": "All supplies confirmed recovered!",
+      "8": "One left. Hurry!",
+      "4": "That leaves two!",
+      "32": "Second container recovered!",
+      "28": "Four supply containers left.",
+      "24": "Those are Aqua GMs, built for underwater combat.\nBe very careful.",
+      "20": "The supplies are sunk at five spots underwater.\nRecover them quickly."
+    },
+    "game/language/lang_file_jp04_0311.xmb": {
+      "60": "Start by wiping out the force\ndefending the island.",
+      "56": "Each island is partly fortified.\nWatch for fire from the gun emplacements.",
+      "52": "You've secured the first island.\nHurry and take the other two.",
+      "48": "In the meantime, the enemy may try to retake\nany facility you've captured.",
+      "44": "Watch the enemy's movements closely!",
+      "40": "The island is secure.",
+      "12": "The island is secure.",
+      "20": "The island is secure.",
+      "16": "The island is secure.",
+      "64": "The island is secure.",
+      "36": "Take the last communications facility.\nKeep the enemy from taking back the others.",
+      "32": "All facilities are secure! The operation was a success!",
+      "68": "The enemy has taken a facility.\nTake it back now!",
+      "8": "The enemy has taken a facility.\nTake it back now!",
+      "4": "The enemy has taken a facility.\nTake it back now!"
+    },
+    "game/language/lang_file_kr04_0307.xmb": {
+      "20": "Head for the summit and watch for fire from above."
+    },
+    "game/language/lang_file_us04_0307.xmb": {
+      "20": "Head for the summit and watch for fire from above."
+    }
+  }
+}

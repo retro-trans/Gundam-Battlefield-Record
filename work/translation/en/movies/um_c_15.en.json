@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_15.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0104_0059",
+      "start_ms": 620,
+      "end_ms": 4580,
+      "en": "Brig. Gen. Godwin, we should\nfall back and re-form the line."
+    },
+    {
+      "source": "$cpt_0104_0060",
+      "start_ms": 4580,
+      "end_ms": 10240,
+      "en": "I can't authorize a retreat.\nWithout the port, this city can't function."
+    },
+    {
+      "source": "$cpt_0104_0061",
+      "start_ms": 10240,
+      "end_ms": 13040,
+      "en": "Stop the enemy right where you are,\nwhatever it takes!"
+    },
+    {
+      "source": "$cpt_0104_0062",
+      "start_ms": 13040,
+      "end_ms": 15400,
+      "en": "But we'd be throwing lives away..."
+    },
+    {
+      "source": "$cpt_0104_0063",
+      "start_ms": 15400,
+      "end_ms": 18560,
+      "en": "You gonna run off alone\nand get your people killed again?"
+    },
+    {
+      "source": "$cpt_0104_0064",
+      "start_ms": 19210,
+      "end_ms": 21570,
+      "en": "Just like in Operation 41."
+    },
+    {
+      "source": "$cpt_0104_0066",
+      "start_ms": 21570,
+      "end_ms": 26900,
+      "en": "Two and Three, we stop the enemy here."
+    }
+  ]
+}

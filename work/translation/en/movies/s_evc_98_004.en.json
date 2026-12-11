@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_98_004.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0108_0165",
+      "start_ms": 350,
+      "end_ms": 4700,
+      "en": "No... I'm not the man they think I am."
+    },
+    {
+      "source": "$cpt_0108_0166",
+      "start_ms": 4750,
+      "end_ms": 7270,
+      "en": "Captain, your orders?"
+    },
+    {
+      "source": "$cpt_0108_0167",
+      "start_ms": 7270,
+      "end_ms": 10110,
+      "en": "All right. Send the mobile suits in."
+    },
+    {
+      "source": "$cpt_0108_0168",
+      "start_ms": 10110,
+      "end_ms": 12520,
+      "en": "N-no good! The enemy's surrounded us!"
+    },
+    {
+      "source": "$cpt_0108_0169",
+      "start_ms": 12520,
+      "end_ms": 13820,
+      "en": "We're cut off!"
+    },
+    {
+      "source": "$cpt_0108_0171",
+      "start_ms": 14000,
+      "end_ms": 21880,
+      "en": "Lieutenant Courand, thanks to your unit,\nwe drove Zeon out of North America in short order."
+    },
+    {
+      "source": "$cpt_0108_0172",
+      "start_ms": 21900,
+      "end_ms": 24930,
+      "en": "You're the hero of Operation 41."
+    },
+    {
+      "source": "$cpt_0108_0172",
+      "start_ms": 24930,
+      "end_ms": 28890,
+      "en": "Public Affairs wants to run a story about your unit."
+    },
+    {
+      "source": "$cpt_0108_0173",
+      "start_ms": 28910,
+      "end_ms": 35720,
+      "en": "We want you to help with publicity from now on,\nas the 04th Company's only survivor."
+    }
+  ]
+}

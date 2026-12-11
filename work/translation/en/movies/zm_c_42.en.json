@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "movie": "movie/zm_c_42.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0167_0077",
+      "start_ms": 220,
+      "end_ms": 1600,
+      "en": "Commander, what are you doing?"
+    },
+    {
+      "source": "$cpt_0167_0079",
+      "start_ms": 1860,
+      "end_ms": 4980,
+      "en": "Yeah! You can't tell us to run now,\nwhen we've come this far!"
+    },
+    {
+      "source": "$cpt_0167_0080",
+      "start_ms": 4980,
+      "end_ms": 6890,
+      "en": "I'll deal with him."
+    },
+    {
+      "source": "$cpt_0167_0081",
+      "start_ms": 6890,
+      "end_ms": 11100,
+      "en": "If that larger force surrounds us, we're done."
+    },
+    {
+      "source": "$cpt_0167_0082",
+      "start_ms": 11100,
+      "end_ms": 15980,
+      "en": "I'm fighting with you to the end, Commander.\nThat's why I came."
+    },
+    {
+      "source": "$cpt_0167_0083",
+      "start_ms": 15980,
+      "end_ms": 17520,
+      "en": "We all are, Commander."
+    },
+    {
+      "source": "$cpt_0167_0084",
+      "start_ms": 17520,
+      "end_ms": 20780,
+      "en": "You don't have to die here."
+    },
+    {
+      "source": "$cpt_0167_0085",
+      "start_ms": 20780,
+      "end_ms": 22840,
+      "en": "Then I'll stay behind!"
+    },
+    {
+      "source": "$cpt_0167_0086",
+      "start_ms": 22840,
+      "end_ms": 24160,
+      "en": "You have to live."
+    },
+    {
+      "source": "$cpt_0167_0087",
+      "start_ms": 24160,
+      "end_ms": 27220,
+      "en": "I need you to see what this fight comes to mean."
+    },
+    {
+      "source": "$cpt_0167_0088",
+      "start_ms": 27220,
+      "end_ms": 28280,
+      "en": "Commander..."
+    },
+    {
+      "source": "$cpt_0167_0089",
+      "start_ms": 28280,
+      "end_ms": 29380,
+      "en": "Please..."
+    },
+    {
+      "source": "$cpt_0167_0090",
+      "start_ms": 29380,
+      "end_ms": 32640,
+      "en": "Estelle, send us the escape route."
+    },
+    {
+      "source": "$cpt_0167_0091",
+      "start_ms": 32640,
+      "end_ms": 33430,
+      "en": "Ailos!"
+    },
+    {
+      "source": "$cpt_0167_0092",
+      "start_ms": 33430,
+      "end_ms": 35260,
+      "en": "I'm sorry, Ailos."
+    },
+    {
+      "source": "$cpt_0167_0093",
+      "start_ms": 35260,
+      "end_ms": 37800,
+      "en": "Commander... No. Erik."
+    },
+    {
+      "source": "$cpt_0167_0094",
+      "start_ms": 37800,
+      "end_ms": 41480,
+      "en": "You have to keep fighting to stay alive too."
+    },
+    {
+      "source": "$cpt_0167_0094",
+      "start_ms": 41480,
+      "end_ms": 45800,
+      "en": "I can't bear to lose another childhood friend."
+    },
+    {
+      "source": "$cpt_0167_0095",
+      "start_ms": 45800,
+      "end_ms": 47380,
+      "en": "That's what I plan to do."
+    },
+    {
+      "source": "$cpt_0167_0096",
+      "start_ms": 47380,
+      "end_ms": 49740,
+      "en": "I've sent the escape route."
+    },
+    {
+      "source": "$cpt_0167_0097",
+      "start_ms": 49740,
+      "end_ms": 52400,
+      "en": "All right, go!"
+    }
+  ]
+}

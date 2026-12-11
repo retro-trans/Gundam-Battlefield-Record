@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "movie": "movie/s_evc_71_001.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "start_ms": 10,
+      "end_ms": 2100,
+      "source": "$cpt_0153_0026",
+      "en": "We can't take chances\nwith Tatiana out there.",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 2100,
+      "end_ms": 4640,
+      "source": "$cpt_0153_0027",
+      "en": "If we hold back,\nthey'll get suspicious.",
+      "position": [
+        1093,
+        405
+      ]
+    },
+    {
+      "start_ms": 4640,
+      "end_ms": 6370,
+      "source": "$cpt_0153_0028",
+      "en": "Then what the hell\nam I supposed to do?!",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 6370,
+      "end_ms": 8970,
+      "source": "$cpt_0153_0029",
+      "en": "We'll have to aim away\nfrom the cockpits.",
+      "position": [
+        1093,
+        405
+      ]
+    },
+    {
+      "start_ms": 8970,
+      "end_ms": 11010,
+      "source": "$cpt_0153_0030",
+      "en": "The way you stay calm\ngets on my nerves!",
+      "position": [
+        214,
+        426
+      ]
+    },
+    {
+      "start_ms": 11010,
+      "end_ms": 13970,
+      "source": "$cpt_0153_0031",
+      "en": "Right now we have to\nstay calm, even if\nwe fake it.",
+      "position": [
+        1093,
+        405
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}

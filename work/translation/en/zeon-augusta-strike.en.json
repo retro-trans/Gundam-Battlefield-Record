@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp04_0161.xmb": {
+      "108": "I've sent the air defense coordinates.\nCheck your radar.",
+      "112": "Half the air defense sites are down! Half to go!",
+      "164": "That special mobile unit is in Block B7.",
+      "168": "Damn hyenas! Second unit, hold them off!",
+      "172": "Confirmed destroyed! One to go!",
+      "176": "Nice work, Commander. Radar dome destroyed!",
+      "180": "Keep going. Destroy every air defense site!",
+      "184": "Looks like the enemy sent reinforcements!",
+      "196": "Radar dome destroyed! Three targets left!",
+      "200": "Target down! Two left!",
+      "204": "Do what we can now. We'll deal with the hyenas later!",
+      "208": "Think about it later. We have no time.",
+      "212": "Seeing this operation through\nis how we honor those who died...",
+      "216": "While they hold the hyenas off,\nwe'll finish our mission.",
+      "220": "Damn it! Am I making her shoot our own again?!",
+      "236": "Colonel, who's going to deal with them...?",
+      "240": "Invisible Knights, prioritize the air defense sites!",
+      "244": "Once those Federation politicians see this power,\nthey won't be able to help looking up into space.",
+      "248": "And we'll make them see\nwho's above and who's below.",
+      "252": "Once this operation succeeds,\nthe world will know Zeon is alive and well.",
+      "256": "Our hope will descend from space.",
+      "268": "Earth has ruled us on its own terms long enough.\nWe'll end that with our own hands.",
+      "272": "Once they know the Moon can strike at any time,\nthose cowards will rush to the negotiating table.",
+      "324": "Colonel, you can't mean...?!",
+      "328": "Looks like I'm the only one who can make it.",
+      "332": "All air defense sites in scan range destroyed!",
+      "336": "Ah! There's still one left!",
+      "340": "Where?!",
+      "344": "Commander, get clear! There's no time!",
+      "348": "Send me the coordinates!",
+      "352": "Ah! Sent!",
+      "356": "I'll go!",
+      "360": "I'll go!",
+      "404": "Eight...",
+      "408": "Seven...",
+      "412": "Eleven...",
+      "416": "Ten seconds.",
+      "420": "Thirteen...",
+      "424": "Twelve...",
+      "428": "Fifteen...",
+      "432": "Fourteen...",
+      "436": "Seventeen...",
+      "440": "Sixteen...",
+      "484": "Those Federation fools got comfortable\nin their false peace. I'll show them!",
+      "488": "The rest is up to you, Major Erik!",
+      "492": "Fall back.",
+      "496": "Glory to Zeon!",
+      "500": "Don't make me say it twice!",
+      "504": "We're leaving the other units to die?!",
+      "508": "Damn...",
+      "512": "Thirty seconds until the projectile hits.",
+      "516": "Eighteen...",
+      "520": "We're out of time!",
+      "564": "She would never betray us!",
+      "568": "Estelle,\nat least fire the retreat signal.",
+      "572": "People are still fighting because they believe...",
+      "576": "What did Colonel Eichmann do it all for...?",
+      "580": "And she still hasn't come back.",
+      "584": "Maybe something's keeping her away, or...",
+      "588": "Why isn't it coming down?!",
+      "592": "It can't be...",
+      "596": "One...",
+      "600": "Two...",
+      "604": "Three...",
+      "608": "Four...",
+      "612": "Five...",
+      "616": "Six...",
+      "620": "No... This can't be happening...",
+      "624": "Did something happen to our forces on the Moon...?",
+      "628": "Our support force will attack the base head-on first.",
+      "632": "Commander, use that opening to destroy\nthe radar dome at Augusta Base.",
+      "636": "We are operating jointly with other units.",
+      "640": "Whatever happens on the ground,\nour lunar forces will fire the projectile\nto strike at 1800 hours.",
+      "644": "Once all air defenses are down, leave Augusta Base\nand rally the unit at the rendezvous point.",
+      "648": "Rejoin the unit after destroying the dome\nand focus on the remaining air defense sites.",
+      "652": "You'll be on your own for this part of the mission.",
+      "656": "Good luck.",
+      "660": "Lieutenant Tatiana will join us after the operation.",
+      "664": "We've briefed Lieutenant Tatiana Doerr\non this operation. She's currently undercover\nwith the Federation Forces.",
+      "668": "If you evacuate too late, we can't rescue you.\nTime your withdrawal carefully."
+    },
+    "game/language/lang_file_jp04_0169.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0170.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0171.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0173.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0175.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0177.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0178.xmb": {
+      "12": "Good luck."
+    },
+    "game/language/lang_file_jp04_0179.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0180.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0181.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0182.xmb": {
+      "20": "Good luck."
+    },
+    "game/language/lang_file_jp04_0183.xmb": {
+      "20": "Good luck."
+    }
+  }
+}

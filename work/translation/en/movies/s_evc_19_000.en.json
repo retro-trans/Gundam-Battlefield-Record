@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_19_000.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0109_0073",
+      "start_ms": 50,
+      "end_ms": 3030,
+      "en": "All tracked enemy mobile suits destroyed."
+    },
+    {
+      "source": "$cpt_0109_0074",
+      "start_ms": 3030,
+      "end_ms": 4530,
+      "en": "Everyone made it. Whew."
+    },
+    {
+      "source": "$cpt_0109_0075",
+      "start_ms": 4530,
+      "end_ms": 9800,
+      "en": "Heh. We've got a damn good captain, that's why."
+    },
+    {
+      "source": "$cpt_0109_0076",
+      "start_ms": 9800,
+      "end_ms": 14290,
+      "en": "The lieutenant's right! I'm just glad\nI made it in one piece!"
+    },
+    {
+      "source": "$cpt_0109_0077",
+      "start_ms": 14290,
+      "end_ms": 16220,
+      "en": "No... that's not it."
+    },
+    {
+      "source": "$cpt_0109_0078",
+      "start_ms": 16220,
+      "end_ms": 20820,
+      "en": "Would you quit being modest for once, Captain?"
+    },
+    {
+      "source": "$cpt_0109_0079",
+      "start_ms": 20820,
+      "end_ms": 27610,
+      "en": "We won this together. I couldn't have done it\nwithout all of you."
+    },
+    {
+      "source": "$cpt_0109_0080",
+      "start_ms": 27610,
+      "end_ms": 30200,
+      "en": "Heh. Sure, if you put it that way."
+    },
+    {
+      "source": "$cpt_0109_0081",
+      "start_ms": 30200,
+      "end_ms": 33620,
+      "en": "You could stand to show a little tact, Lieutenant."
+    },
+    {
+      "source": "$cpt_0109_0082",
+      "start_ms": 33620,
+      "end_ms": 36470,
+      "en": "Well, that's a first from you, Cherie."
+    },
+    {
+      "source": "$cpt_0109_0083",
+      "start_ms": 36470,
+      "end_ms": 39130,
+      "en": "Looks like we're starting to act like a team."
+    },
+    {
+      "source": "$cpt_0109_0084",
+      "start_ms": 39130,
+      "end_ms": 40190,
+      "en": "So it seems."
+    },
+    {
+      "source": "$cpt_0109_0085",
+      "start_ms": 40190,
+      "end_ms": 42720,
+      "en": "Good news, everyone. Your next mission."
+    },
+    {
+      "source": "$cpt_0109_0086",
+      "start_ms": 42720,
+      "end_ms": 45880,
+      "en": "Figures a mission would come and ruin the moment."
+    },
+    {
+      "source": "$cpt_0109_0087",
+      "start_ms": 45880,
+      "end_ms": 52860,
+      "en": "Zeon remnants have risen up in New Yark and\nin cities around the world, all at once."
+    },
+    {
+      "source": "$cpt_0109_0088",
+      "start_ms": 52860,
+      "end_ms": 56650,
+      "en": "Return to base at once.\nProceed with the next operation."
+    },
+    {
+      "source": "$cpt_0109_0089",
+      "start_ms": 56650,
+      "end_ms": 58590,
+      "en": "I'll take you down with me!"
+    },
+    {
+      "source": "$cpt_0109_0090",
+      "start_ms": 58590,
+      "end_ms": 59710,
+      "en": "Captain Courand!"
+    },
+    {
+      "source": "$cpt_0109_0092",
+      "start_ms": 60950,
+      "end_ms": 62620,
+      "en": "I won't let you!"
+    },
+    {
+      "source": "$cpt_0109_0093",
+      "start_ms": 62620,
+      "end_ms": 63730,
+      "en": "Lieutenant!"
+    },
+    {
+      "source": "$cpt_0109_0094",
+      "start_ms": 63730,
+      "end_ms": 65700,
+      "en": "Don't underestimate me!"
+    },
+    {
+      "source": "$cpt_0109_0096",
+      "start_ms": 68610,
+      "end_ms": 70300,
+      "en": "Lieutenant Carter!"
+    },
+    {
+      "source": "$cpt_0109_0097",
+      "start_ms": 70300,
+      "end_ms": 73220,
+      "en": "Answer me! Lieutenant, answer me!"
+    },
+    {
+      "source": "$cpt_0109_0098",
+      "start_ms": 73220,
+      "end_ms": 77180,
+      "en": "No... This can't be happening..."
+    },
+    {
+      "source": "$cpt_0109_0099",
+      "start_ms": 77180,
+      "end_ms": 80170,
+      "en": "I'm getting him out. Somebody help me!"
+    },
+    {
+      "source": "$cpt_0109_0100",
+      "start_ms": 80170,
+      "end_ms": 82170,
+      "en": "Leave it, Captain..."
+    },
+    {
+      "source": "$cpt_0109_0101",
+      "start_ms": 82170,
+      "end_ms": 83180,
+      "en": "Don't stop me!"
+    },
+    {
+      "source": "$cpt_0109_0102",
+      "start_ms": 83180,
+      "end_ms": 86420,
+      "en": "You know as well as I do..."
+    },
+    {
+      "source": "$cpt_0109_0104",
+      "start_ms": 88140,
+      "end_ms": 89200,
+      "en": "Captain..."
+    },
+    {
+      "source": "$cpt_0109_0105",
+      "start_ms": 89200,
+      "end_ms": 92170,
+      "en": "I let my guard down. It got him killed."
+    },
+    {
+      "source": "$cpt_0109_0106",
+      "start_ms": 92170,
+      "end_ms": 94180,
+      "en": "He was right about me."
+    },
+    {
+      "source": "$cpt_0109_0107",
+      "start_ms": 94180,
+      "end_ms": 95200,
+      "en": "It should've been me."
+    },
+    {
+      "source": "$cpt_0109_0108",
+      "start_ms": 95200,
+      "end_ms": 99180,
+      "en": "No! We need people like you."
+    },
+    {
+      "source": "$cpt_0109_0109",
+      "start_ms": 99180,
+      "end_ms": 104350,
+      "en": "For the world after the war... That's why he..."
+    }
+  ]
+}

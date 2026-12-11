@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "files": {
+    "game/language/lang_file_jp01.xmb": {
+      "2540": "Remember Camera Angle",
+      "2544": "Camera Up/Down",
+      "2548": "Camera Left/Right",
+      "2552": "Sniping Camera Up/Down",
+      "2556": "Sniping Camera Left/Right",
+      "2560": "Vibration",
+      "2564": "Motion Controls",
+      "2572": "Online Status"
+    }
+  }
+}

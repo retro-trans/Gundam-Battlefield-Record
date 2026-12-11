@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "movie": "movie2/s_evc_13_000.pam",
+  "status": "two local audio readings compared, playback review pending",
+  "segments": [
+    {
+      "source": "film dialogue 01",
+      "start_ms": 18350,
+      "end_ms": 20300,
+      "en": "This new model..."
+    },
+    {
+      "source": "film dialogue 02",
+      "start_ms": 20800,
+      "end_ms": 23580,
+      "en": "Surprised?"
+    },
+    {
+      "source": "film dialogue 03",
+      "start_ms": 23580,
+      "end_ms": 29100,
+      "en": "It was collecting dust in a mobile suit hangar\non the edge of the industrial district."
+    },
+    {
+      "source": "film dialogue 04",
+      "start_ms": 29100,
+      "end_ms": 32860,
+      "en": "I heard development stalled\nafter the military cutbacks."
+    },
+    {
+      "source": "film dialogue 05",
+      "start_ms": 32860,
+      "end_ms": 36920,
+      "en": "I never thought I'd see it here of all places."
+    },
+    {
+      "source": "film dialogue 06",
+      "start_ms": 36920,
+      "end_ms": 38420,
+      "en": "Who set this up?"
+    },
+    {
+      "source": "film dialogue 07",
+      "start_ms": 38920,
+      "end_ms": 40900,
+      "en": "Brig. Gen. Godwin went to the brass."
+    },
+    {
+      "source": "film dialogue 08",
+      "start_ms": 40900,
+      "end_ms": 43860,
+      "en": "Looks like he pulled strings\nto get it assigned to us."
+    },
+    {
+      "source": "film dialogue 09",
+      "start_ms": 43860,
+      "end_ms": 45920,
+      "en": "I'm sure you've figured it out..."
+    },
+    {
+      "source": "film dialogue 10",
+      "start_ms": 45920,
+      "end_ms": 49240,
+      "en": "They wouldn't hand this over to us\nwithout wanting something in return."
+    },
+    {
+      "source": "film dialogue 11",
+      "start_ms": 49240,
+      "end_ms": 52060,
+      "en": "So they want data from the battlefield."
+    },
+    {
+      "source": "film dialogue 12",
+      "start_ms": 52060,
+      "end_ms": 52860,
+      "en": "Exactly."
+    },
+    {
+      "source": "film dialogue 13",
+      "start_ms": 52860,
+      "end_ms": 57360,
+      "en": "With all the ground you cover,\nyou're just what they need to collect it."
+    },
+    {
+      "source": "film dialogue 14",
+      "start_ms": 57360,
+      "end_ms": 60840,
+      "en": "Either way, the extra firepower is welcome."
+    },
+    {
+      "source": "film dialogue 15",
+      "start_ms": 60840,
+      "end_ms": 63500,
+      "en": "Don't worry about any of that. Just use it."
+    },
+    {
+      "source": "film dialogue 16",
+      "start_ms": 63500,
+      "end_ms": 66540,
+      "en": "If anyone can handle it, it's you."
+    }
+  ],
+  "timing_review_open": [
+    "The two remarks around the reveal are timed to the visible scene and the recognition boundaries. Their exact pauses need playback review."
+  ]
+}

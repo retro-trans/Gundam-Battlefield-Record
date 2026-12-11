@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_26.pam",
+  "status": "working draft matched to disc assets; timing review pending",
+  "segments": [
+    {
+      "source": "$cpt_0108_0178",
+      "start_ms": 540,
+      "end_ms": 1740,
+      "en": "Cherie?"
+    },
+    {
+      "source": "$cpt_0108_0179",
+      "start_ms": 1740,
+      "end_ms": 2610,
+      "en": "I can hear you."
+    },
+    {
+      "source": "$cpt_0108_0180",
+      "start_ms": 2610,
+      "end_ms": 6510,
+      "en": "You saved my life. I'm sorry."
+    },
+    {
+      "source": "$cpt_0108_0181",
+      "start_ms": 6510,
+      "end_ms": 11930,
+      "en": "Captain, when someone saves your life,\nyou say 'thank you,' not 'I'm sorry.'"
+    },
+    {
+      "source": "$cpt_0108_0182",
+      "start_ms": 11930,
+      "end_ms": 14110,
+      "en": "I see. I'm sorry."
+    },
+    {
+      "source": "$cpt_0108_0183",
+      "start_ms": 14110,
+      "end_ms": 15880,
+      "en": "There you go again."
+    },
+    {
+      "source": "$cpt_0108_0184",
+      "start_ms": 15880,
+      "end_ms": 18820,
+      "en": "I'll remember next time."
+    },
+    {
+      "source": "$cpt_0108_0185",
+      "start_ms": 18820,
+      "end_ms": 21340,
+      "en": "Did you know, Captain?"
+    },
+    {
+      "source": "$cpt_0108_0186",
+      "start_ms": 21340,
+      "end_ms": 27000,
+      "en": "Before we ever went into space,\npeople used to wish on shooting stars."
+    },
+    {
+      "source": "$cpt_0108_0187",
+      "start_ms": 27000,
+      "end_ms": 28600,
+      "en": "A wish..."
+    },
+    {
+      "source": "$cpt_0108_0188",
+      "start_ms": 28600,
+      "end_ms": 33290,
+      "en": "In one island nation, they called those drops\nthat fell from the sky into the sea..."
+    },
+    {
+      "source": "$cpt_0108_0188",
+      "start_ms": 33300,
+      "end_ms": 35460,
+      "en": "...Varuna's Tears."
+    },
+    {
+      "source": "$cpt_0108_0189",
+      "start_ms": 35460,
+      "end_ms": 37130,
+      "en": "Varuna's Tears..."
+    },
+    {
+      "source": "$cpt_0108_0190",
+      "start_ms": 37130,
+      "end_ms": 40310,
+      "en": "You're the second person I've told this to."
+    },
+    {
+      "source": "$cpt_0108_0191",
+      "start_ms": 40310,
+      "end_ms": 41900,
+      "en": "You..."
+    },
+    {
+      "source": "$cpt_0108_0192",
+      "start_ms": 41900,
+      "end_ms": 45450,
+      "en": "I'm sorry. I'm rambling. I'll head back."
+    }
+  ]
+}

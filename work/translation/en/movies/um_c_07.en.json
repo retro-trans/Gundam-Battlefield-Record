@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "movie": "movie/um_c_07.pam",
+  "status": "disc dialogue matched, playback review pending",
+  "segments": [
+    {
+      "source": "$cpt_0100_0148",
+      "start_ms": 190,
+      "end_ms": 3800,
+      "en": "That soft streak'll\nget you killed one day.",
+      "position": [
+        1060,
+        647
+      ]
+    }
+  ],
+  "portrait_dialogue": true
+}
