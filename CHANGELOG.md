@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.8.0 - 2026-12-11
+## 0.8.0 - 2026-12-12
 
 - Packaged the first public English release from local build `0.1.53`, with full disc patches for RPCS3 and PS3 fSELF loader testing.
 - Included the English menus, campaign dialogue, field radio, timed movie subtitles, and 2× G24 font textures.
