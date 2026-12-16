@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.1 - 2026-12-16
+
+- Packaged local build `0.1.54` for RPCS3 and PS3 fSELF loader testing to address the Odessa Defense cutscene crashes.
+- Included a full patch for the supported original ISO and an upgrade patch from the matching `v0.8.0` ISO for each edition.
+
+## 0.1.54 - 2026-12-16
+
+- Restored the original 720p and 480p G24 texture sizes after reproducing the Odessa Defense opening crash on the English release. The English translation, variable-width spacing, and movie subtitles are included.
+- Played the opening cutscene with English subtitles and entered combat from the reported Earth Federation save in muted RPCS3.
+- Played the boss cutscene with English subtitles and returned to combat in a diagnostic run that advanced the battle phases on timers. Audible playback remains unverified.
+
 ## 0.8.0 - 2026-12-12
 
 - Packaged the first public English release from local build `0.1.53`, with full disc patches for RPCS3 and PS3 fSELF loader testing.

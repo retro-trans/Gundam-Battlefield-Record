@@ -2,7 +2,7 @@
 
 The current source is the `BLJS-10050` disc at application version `01.00`. The local ISO SHA-1 is `b42e5ea09ab2e98d602a47e6303a260d8c48847a`. Its filesystem and sampled game payloads are readable directly. This hash differs from the cataloged Redump identity, so use the local hash when reproducing these checks. [Title Screen disc record](https://titlescreen.org/release/r3c7n0d5/kidou-senshi-gundam-senki)
 
-The latest local build is `0.1.53`. Open `work/output/0.1.53/BLJS10050` in RPCS3. The folder under `hardware/BLJS10050` requires a PS3 loader that accepts fSELF executables. There are 26,936 localized XMB references across the three locales. The 75 remaining scanner matches include 30 full-width serial digits, 36 unused markers, and nine spacing characters. The build draws 701 English dialogue subtitles and 12 location and date cards during the original movies. Thirteen staff name readings and physical PS3 validation remain open.
+The latest local build is `0.1.54`. Open `work/output/0.1.54/BLJS10050` in RPCS3. The folder under `hardware/BLJS10050` requires a PS3 loader that accepts fSELF executables. There are 26,936 localized XMB references across the three locales. The 75 remaining scanner matches include 30 full-width serial digits, 36 unused markers, and nine spacing characters. The build draws 701 English dialogue subtitles and 12 location and date cards during the original movies. Thirteen staff name readings and physical PS3 validation remain open.
 
 | Asset | Result |
 | --- | --- |
@@ -44,6 +44,10 @@ The stock disc and production 0.1.49 have identical embedded-text catalogs. The 
 The boot parameter tables contain 105 unit and 277 weapon model codes with Japanese names. Of those, 104 unit codes and 249 weapon codes have English `$code_` values in all three main language tables. A search for the 29 other identifiers found zero exact code strings in the nine stock PRM tables. Several of the weapon codes occur in the model-position tables. This check covers the listed identifiers and the stock parameters.
 
 A muted RPCS3 diagnostic substituted distinctive test names for five boot CSV fields and separate names for the Gelgoog and Heavy Beam Rifle in each main language table. The mission 167 roster displayed the XMB Gelgoog marker. The pause screen displayed the XMB rifle marker, Beam Naginata +, and Invisible Shield. See `work/ui/0.1.49-parameter-probe-layout.json` and the receipt in `work/source/embedded-text/0.1.49-probe/diagnostic.json`. The diagnostic uses the isolated QA profile and its saved checkpoint.
+
+## 0.1.54 Odessa Defense cutscene fix
+
+Reproduced the Earth Federation mission 3 opening crash in `0.8.0` on RPCS3. Restored the original G24 texture bundles at both resolutions. The resulting `game.arb` matches the verified `0.1.52` archive byte for byte. Both executables come from `0.1.53` and retain the variable-width font and movie subtitle code. With the submitted save, the local build played the English-subtitled opening cutscene and reached combat in muted 720p RPCS3. A separate diagnostic advanced the battle phases on timers and confirmed that the boss cutscene also plays with English subtitles and returns to combat. Audible playback and physical PS3 playback still need verification.
 
 ## 0.1.53 double-resolution G24 font
 

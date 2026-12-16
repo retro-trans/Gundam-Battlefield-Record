@@ -8,11 +8,11 @@ Help check dialogue against the Japanese, play through both campaigns, or report
 
 ## Play it
 
-The `v0.8.0` English release packages local build `0.1.53`. It includes English campaign text, menus, field radio, and timed movie subtitles, plus the game's G24 font at twice its original texture resolution. [Release and downloads](https://github.com/retro-trans/Gundam-Battlefield-Record/releases/tag/v0.8.0)
+The `v0.8.1` English release packages local build `0.1.54`. It keeps the English campaign text, menus, field radio, and timed movie subtitles. Restoring the original G24 font texture resolution fixes the Odessa Defense cutscene crashes reproduced in RPCS3. [Release and downloads](https://github.com/retro-trans/Gundam-Battlefield-Record/releases/tag/v0.8.1)
 
 ### Apply
 
-Use a decrypted ISO from your own original Japanese `BLJS-10050` disc at application version `01.00`. The required ISO has SHA-1 `b42e5ea09ab2e98d602a47e6303a260d8c48847a`. In Retro Trans Tools, open **Automatic**, scan the ISO, and select the edition for your setup and version `v0.8.0`. For manual xdelta instructions, asset names, and checksums, see the [release notes](https://github.com/retro-trans/Gundam-Battlefield-Record/releases/tag/v0.8.0).
+In Retro Trans Tools, open **Automatic** and scan a decrypted ISO from your own original Japanese `BLJS-10050` disc at application version `01.00` or the patched `v0.8.0` ISO for your edition. Select your edition and `v0.8.1`. The supported original ISO has SHA-1 `b42e5ea09ab2e98d602a47e6303a260d8c48847a`. For manual xdelta instructions, asset names, and checksums, see the [release notes](https://github.com/retro-trans/Gundam-Battlefield-Record/releases/tag/v0.8.1).
 
 Use the RPCS3 edition for emulation. The PS3 fSELF edition is provided for compatible loader testing and awaits physical hardware verification. On PS3, remove any existing installation for this title from **Game Data Utility** before starting the patched game. Keep your saves in **Saved Data Utility (PS3)**.
 
@@ -60,4 +60,4 @@ Build from a copy of the game you own. This is an unofficial fan project. The or
 
 The latest archive audit counted 26,936 localized XMB references across three in-game locale tables. The build also includes 701 English movie dialogue cues and 12 location and date cards. Coverage counts track archive records. Proofreading and playthroughs are tracked in the [review notes](docs/field-radio-review.md) and [changelog](CHANGELOG.md).
 
-RPCS3 checks for `0.1.53` covered the Pincer Attack mission panel at 720p and 480p, plus the tactical briefing and combat HUD at 720p. Thirteen staff name readings and physical PS3 validation remain open.
+RPCS3 checks for `0.1.54` covered the Odessa Defense opening and boss cutscenes, English subtitles, and the return to combat. The boss retest used diagnostic phase timers. The tests ran at 720p with audio muted. Thirteen staff name readings and physical PS3 validation remain open.
